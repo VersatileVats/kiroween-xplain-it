@@ -1,0 +1,936 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add the toggle button and asset tags to `public/index.html`": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862258
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968871303
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968929707
+      }
+    ],
+    "1.2 Create `public/css/storybook.css` with the static look": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862354
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968871793
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968930228
+      }
+    ],
+    "1.3 Create the `public/js/storybook.js` skeleton and toggle sync": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862400
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968872394
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968930746
+      }
+    ],
+    "2.1 Implement section collection and the book builder": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862443
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968935099
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969113242
+      }
+    ],
+    "2.2 Implement the Cover and `cloneWordmark()`": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862484
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969117453
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969174851
+      }
+    ],
+    "2.3 Implement enter and exit sequences": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862533
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969179015
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969315555
+      }
+    ],
+    "3. Checkpoint - Verify book structure": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862576
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969317332
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969848087
+      }
+    ],
+    "4.1 Implement the turn engine": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862627
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969851976
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970027863
+      }
+    ],
+    "4.2 Wire navigation input": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862671
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970032083
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970166186
+      }
+    ],
+    "4.3 Implement the table of contents": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862717
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970170387
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970236411
+      }
+    ],
+    "4.4 Implement Page_Sound and the Sound_Control": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862762
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970240683
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970322602
+      }
+    ],
+    "5. Checkpoint - Verify navigation and sound wiring": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862804
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970326876
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970515182
+      }
+    ],
+    "6.2 Write the manual QA checklist `devlogs/hackathon-storybook-mode-manual-qa.md`": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862854
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970520753
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970612276
+      }
+    ],
+    "7. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968862897
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970616560
+      },
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970655501
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354737
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972747956
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972774490
+      }
+    ],
+    "1. Add markup, styles and script scaffolding": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795968930802
+      }
+    ],
+    "2. Build the book and the enter and exit sequences": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795969315681
+      }
+    ],
+    "4. Implement turning, navigation, table of contents and sound": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970322664
+      }
+    ],
+    "6. Add automated checks and the manual QA checklist": [
+      {
+        "executionId": "91b1558e-cd83-49cf-ae40-4c75ee015443",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795970612355
+      }
+    ],
+    "1.2 Rewrite `public/css/storybook.css` for the single full-stage page and the page-flip layers": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971353961
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971366622
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971593822
+      }
+    ],
+    "1.4 Add the bundled page-flip clips and license note under `public/audio/`": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354058
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971367202
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971594280
+      }
+    ],
+    "2.1 Rework `collectSections()` and `buildBook()` for a single page": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354108
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971600283
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971767128
+      }
+    ],
+    "2.2 Rework the Cover as a single full page": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354159
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971772731
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971851490
+      }
+    ],
+    "2.3 Implement the turn renderer and the timed driver": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354215
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971857204
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972012420
+      }
+    ],
+    "2.4 Rework the enter and exit sequences with the cover-open flip": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354266
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972018022
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972130045
+      }
+    ],
+    "3. Checkpoint - Verify the single-page book and the flip": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354358
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972135740
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972209546
+      }
+    ],
+    "4.1 Rework navigation input to use the renderer": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354403
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972215835
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972276345
+      }
+    ],
+    "4.2 Implement the drag-to-peel driver": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354454
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972282010
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972369252
+      }
+    ],
+    "4.3 Adapt the table of contents to the single-page book": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354504
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972374774
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972424170
+      }
+    ],
+    "4.4 Replace the sound with recorded clips and a synthesized fallback": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354550
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972429801
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972517929
+      }
+    ],
+    "5. Checkpoint - Verify navigation, drag and sound": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354599
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972523498
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972621674
+      }
+    ],
+    "6.2 Rewrite the manual QA checklist `devlogs/hackathon-storybook-mode-manual-qa.md`": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354646
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972627511
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972707038
+      }
+    ],
+    "6.3 Bump the cache-busting versions in `public/index.html`": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971354699
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972713758
+      },
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972741971
+      }
+    ],
+    "1. Rework markup, styles, scaffolding and audio assets": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795971594362
+      }
+    ],
+    "2. Rework the book builder, cover, turn renderer and enter and exit": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972130099
+      }
+    ],
+    "4. Rework navigation, drag, table of contents and sound": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972517992
+      }
+    ],
+    "6. Update tests, QA checklist and cache-busting": [
+      {
+        "executionId": "e1289b17-89c0-4cad-8e3b-82dfe8014c66",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795972742072
+      }
+    ],
+    "1.4 Set up the Verification_Harness and capture a baseline of the current build": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164521
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974177607
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974358741
+      }
+    ],
+    "1.5 Rewrite `public/css/storybook.css` for the sketchbook object and the Strip rig": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164587
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974365847
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974466441
+      }
+    ],
+    "2.1 Rework `collectSections()` and `buildBook()` for the sketchbook": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164643
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974473396
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974688344
+      }
+    ],
+    "2.2 Rebuild the Cover as a normal sketchbook page": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164689
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974693357
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974881729
+      }
+    ],
+    "3.1 Implement `makeSnapshot(page)`": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164732
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974887655
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975005751
+      }
+    ],
+    "3.2 Implement the Strip rig and `setProgress(p)`": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164774
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975012170
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975634506
+      }
+    ],
+    "3.3 Rewire the timed driver, `finishTurn`, enter and exit to the new rig": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164814
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975640641
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975878517
+      }
+    ],
+    "4. Checkpoint - Verify the sketchbook look and the bending turn": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164855
+      },
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975885214
+      },
+      {
+        "executionId": "7f048aea-dd4a-4f2c-a939-5974583cb420",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976398655
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976440644
+      }
+    ],
+    "5.1 Wire the Round_Arrows, the pill and navigation input": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164897
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976447447
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976525919
+      }
+    ],
+    "5.2 Retarget the drag-to-peel driver at the Strip rig": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164943
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976532155
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976587602
+      }
+    ],
+    "5.3 Restyle the table of contents as a dialog": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974164984
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976592762
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976635943
+      }
+    ],
+    "6.1 Implement the robust audio path and diagnostics": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165024
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976642782
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976788570
+      }
+    ],
+    "6.2 Finish the Sound_Toggle state, icon and text": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165065
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976795769
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976845781
+      }
+    ],
+    "7. Checkpoint - Verify controls, drag and audio": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165109
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976854613
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976897117
+      }
+    ],
+    "8.1 Capture the full screenshot set and the audio report": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165187
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976908677
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976943037
+      }
+    ],
+    "8.2 Review every screenshot against the Reference_Description and fix problems": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165223
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976949502
+      }
+    ],
+    "8.3 Capture the final clean set, write the results note and stop the server": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165262
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976955862
+      }
+    ],
+    "9.2 Rewrite the manual QA checklist `devlogs/hackathon-storybook-mode-manual-qa.md`": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165296
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976962835
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795977031887
+      }
+    ],
+    "9.3 Bump the cache-busting versions in `public/index.html`": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165337
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976964597
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795977030243
+      }
+    ],
+    "10. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974165387
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795977039394
+      },
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795977080386
+      }
+    ],
+    "1. Verification harness, markup, styles and audio assets": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974466510
+      }
+    ],
+    "2. Rework the book builder and the cover": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795974881801
+      }
+    ],
+    "3. Build the bending page-turn renderer": [
+      {
+        "executionId": "79ac6aad-a072-4161-a25e-9bd6632e01a3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795975878614
+      }
+    ],
+    "5. Rework controls, drag and table of contents": [
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976636019
+      }
+    ],
+    "6. Harden the audio path and the sound control": [
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976845871
+      }
+    ],
+    "8. Full browser verification and visual review": [
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795976955968
+      }
+    ],
+    "9. Tests, QA checklist and cache-busting": [
+      {
+        "executionId": "cfe4f86f-77d3-48b6-806a-d221ff2c31e3",
+        "chatSessionId": "sess_ff35cf07-9ff9-4b01-ac81-c79b84e12b6c",
+        "timestamp": 1795977032971
+      }
+    ]
+  }
+}

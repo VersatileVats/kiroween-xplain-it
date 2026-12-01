@@ -1,0 +1,4 @@
+# Deployed layout: public/ -> <Web_Root>/, api/ -> <Web_Root>/api/, api/lib/ -> <Web_Root>/api/lib/
+# Helpers here are only ever `require`d by PHP, never requested over HTTP.
+# Apache 2.4 (mod_authz_core). Unconditional on purpose: no <IfModule> that could silently skip the deny.
+Require all denied

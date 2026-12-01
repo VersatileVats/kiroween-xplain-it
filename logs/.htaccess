@@ -1,0 +1,2 @@
+# Diagnostics log directory. Never serve anything from here.
+Require all denied

@@ -1,0 +1,114 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Write bug condition exploration test": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876530
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940884907
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940987224
+      }
+    ],
+    "2. Write preservation property tests (BEFORE implementing fix)": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876588
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940991677
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941052600
+      }
+    ],
+    "3.1 Implement the fix": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876640
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941057117
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941107499
+      }
+    ],
+    "3.2 Verify bug condition exploration test now passes": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876679
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941111870
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941133421
+      }
+    ],
+    "3.3 Verify preservation tests still pass": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876713
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941138373
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941159571
+      }
+    ],
+    "4. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795940876744
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941165178
+      },
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941227391
+      }
+    ],
+    "3. Fix for double scrollbar and page scroll behind the Credits & activity drawer": [
+      {
+        "executionId": "307ce89e-3e2b-4ae4-87ce-7c9eeef8e1e3",
+        "chatSessionId": "sess_68f077b2-9ba3-401a-b355-73a2aaa32198",
+        "timestamp": 1795941159607
+      }
+    ]
+  }
+}

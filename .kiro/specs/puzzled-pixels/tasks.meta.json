@@ -1,0 +1,302 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `api/lib/puzzle_service.php` with Seed, Tear_Map and JSON helpers": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420656
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955429186
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955514261
+      }
+    ],
+    "1.2 Add pure rotation, snap and win helpers to `api/lib/puzzle_service.php`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420720
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955518950
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955552560
+      }
+    ],
+    "2.1 Implement `puzzle_pool()` and `puzzle_resolve_image()` in `api/lib/puzzle_service.php`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420772
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955557861
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955602739
+      }
+    ],
+    "2.2 Implement `puzzle_pick_round()` in `api/lib/puzzle_service.php`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420851
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955612549
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955673013
+      }
+    ],
+    "3.1 Extend `api/ghost-quest.php`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420893
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955677544
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955724256
+      }
+    ],
+    "4. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420944
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955728618
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956643911
+      }
+    ],
+    "5.1 Create `public/js/puzzledpixels.js` core flow": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955420986
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956648524
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956766859
+      }
+    ],
+    "5.2 Add drag, rotate, snap and keyboard handling to `public/js/puzzledpixels.js`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421026
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956772149
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956969140
+      }
+    ],
+    "5.3 Add reference preview, progress, win and controls to `public/js/puzzledpixels.js`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421067
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956973925
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957085661
+      }
+    ],
+    "5.4 Add Puzzled Pixels styles to `public/css/styles.css`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421116
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956649059
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795956767411
+      }
+    ],
+    "6.1 Update `public/index.html`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421157
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957090298
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957154920
+      }
+    ],
+    "6.2 Add the launch branch and mutual exclusion": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421208
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957090833
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957155015
+      }
+    ],
+    "6.3 Bump cache-busting versions in `public/index.html`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421249
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957159789
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957193458
+      }
+    ],
+    "7.1 Create `devlogs/puzzled-pixels-manual-qa.md`": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421292
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957198169
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957260885
+      }
+    ],
+    "8. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955421334
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957267621
+      },
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957334225
+      }
+    ],
+    "1. Build the pure Puzzle_Service helpers": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955552605
+      }
+    ],
+    "2. Implement pool building and round selection": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955673067
+      }
+    ],
+    "3. Add the `puzzle` action to the endpoint": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795955724340
+      }
+    ],
+    "5. Build the browser game": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957085755
+      }
+    ],
+    "6. Wire the launch button, landing section and cache busting": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957193527
+      }
+    ],
+    "7. Add the manual QA checklist": [
+      {
+        "executionId": "25eaf564-154a-4e17-a190-ff0a690b076e",
+        "chatSessionId": "sess_20027e4e-d730-4a99-8520-69ffa1b02964",
+        "timestamp": 1795957260948
+      }
+    ]
+  }
+}

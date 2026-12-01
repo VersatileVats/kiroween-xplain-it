@@ -1,0 +1,18 @@
+.env
+config.local.php
+/vendor/
+.phpunit.result.cache
+.phpunit.cache/
+# public/uploads/*
+!public/uploads/.gitkeep
+dist/
+!logs/.htaccess
+
+# Local scratch files (user audio samples)
+tmp/
+
+# including the logs in github repo, as they will be insightful to the judges
+# logs/*
+
+# Local backups made during cleanups
+# /backup/

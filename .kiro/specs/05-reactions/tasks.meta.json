@@ -1,0 +1,321 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write `sql/migrations/005_reactions.sql`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933412
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885940279
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885967128
+      }
+    ],
+    "1.2 Mirror the table in `sql/schema.sql` and keep `sql/seed.sql` valid": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933565
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885971336
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886046122
+      }
+    ],
+    "2.1 Create `api/lib/reaction_service.php` with kinds and validation": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933631
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885971752
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886046609
+      }
+    ],
+    "2.2 Implement `reaction_set()`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933717
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886088745
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886130999
+      }
+    ],
+    "2.3 Implement `reaction_summary()` and `reaction_summaries_for()`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933757
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886053434
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886088366
+      }
+    ],
+    "3.1 Add the `react` action to `api/explainers.php`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933801
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886137387
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886181207
+      }
+    ],
+    "4.1 Add `reactions` to list, detail, search and My Space responses": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933844
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886181633
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886317026
+      }
+    ],
+    "5. Checkpoint": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933889
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886321296
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886444476
+      }
+    ],
+    "6.1 Create `public/js/reactions.js`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933957
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886448826
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886505373
+      }
+    ],
+    "6.2 Show the buttons in the video modal": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885933996
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886511101
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886553634
+      }
+    ],
+    "6.3 Show read-only counts on cards": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885934037
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886511179
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886554127
+      }
+    ],
+    "6.4 Add styles and bump cache versions": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885934081
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886558732
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886624477
+      }
+    ],
+    "7.1 Update `sql/README.md`": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885934116
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886559059
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886624809
+      }
+    ],
+    "8. Final checkpoint": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795885934165
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886627860
+      },
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886742060
+      }
+    ],
+    "1. Database migration": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886046193
+      }
+    ],
+    "2. Reaction service": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886131051
+      }
+    ],
+    "3. The `react` action": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886181255
+      }
+    ],
+    "4. Reaction fields on existing reads": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886317098
+      }
+    ],
+    "6. Frontend": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886624516
+      }
+    ],
+    "7. Documentation": [
+      {
+        "executionId": "d12a210d-5ccb-4541-92cb-f46dbe3e4c4b",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795886624850
+      }
+    ],
+    "6.5 Use emojis instead of the words Love and Applaud": [
+      {
+        "executionId": "f6d4c5b2-29b2-4ceb-95e8-b2b8e3ad8398",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795887412276
+      },
+      {
+        "executionId": "f6d4c5b2-29b2-4ceb-95e8-b2b8e3ad8398",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795887474119
+      }
+    ],
+    "6.6 Move the lens tag to a tilted top-left corner badge on catalog cards": [
+      {
+        "executionId": "dba399e7-8096-4aae-aafe-6d7101d36883",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795887914203
+      },
+      {
+        "executionId": "dba399e7-8096-4aae-aafe-6d7101d36883",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795887967456
+      }
+    ],
+    "6.7 Simplify the lens tag and make reactions grayscale until used": [
+      {
+        "executionId": "3c7f7eac-142d-49c5-b46c-cb8ba1f3e315",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795888293283
+      },
+      {
+        "executionId": "3c7f7eac-142d-49c5-b46c-cb8ba1f3e315",
+        "chatSessionId": "sess_794d59fd-5ad2-4718-8640-5f0d1fa08cff",
+        "timestamp": 1795888356809
+      }
+    ]
+  }
+}

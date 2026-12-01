@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xplain it!</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=13.1">
+  <link rel="stylesheet" href="css/storybook.css?v=1.3">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="xplain It home"><span class="brand-word">xplain <mark>It</mark></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="#catalog">Catalog</a>
+      <button type="button" class="nav-link nav-btn" id="nav-leaderboard" data-leaderboard-open>Leaderboard</button>
+    </nav>
+    <!-- Auth header control (sign in / credits / account): populated by js/auth.js -->
+    <div id="auth-bar" class="auth-bar" aria-live="polite">
+      <span class="muted">Loading&hellip;</span>
+    </div>
+  </header>
+  <main class="container">
+    <section id="landing" class="landing" aria-labelledby="landing-title">
+      <section id="landing-hero" class="landing-hero" aria-labelledby="landing-title">
+        <p class="landing-eyebrow">Community micro-learning</p>
+        <h1 id="landing-title">Learn any concept in <mark>30 seconds</mark>.</h1>
+        <p class="landing-lead">A community library of 30-second illustrated video explainers, each with a written summary and body you can read without the video. Watching, browsing and searching are free, no account needed.</p>
+        <div class="landing-actions">
+          <a class="landing-cta" href="#catalog">Browse the catalog</a>
+          <a class="landing-cta landing-cta-alt" href="#how-it-works">See how it works</a>
+          <p class="landing-credits">New accounts start with <strong>100 free credits</strong> once the email is confirmed.</p>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="landing-section landing-how" aria-labelledby="how-title">
+        <h2 id="how-title">How it works</h2>
+        <ol class="landing-steps">
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Search</h3>
+            <p>Watching is free. The catalog is searched before anything is generated.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Generate</h3>
+            <p>Spend 20 credits, pick a lens, preview the result and publish it.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Collaborate</h3>
+            <p>Request a collab to freeze 10 credits. The creator has 24 hours to answer.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Earn</h3>
+            <p>Play Ghost Busters to earn free credits.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="explainer-format" class="landing-section" aria-labelledby="format-title">
+        <h2 id="format-title">Inside an explainer</h2>
+        <ul class="landing-cards">
+          <li class="feature-card">
+            <h3>Illustrated 30-second video</h3>
+            <p>A video made of timed illustrated scenes, with a voiceover.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Written summary and body</h3>
+            <p>Every explainer can be read without the video.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Simple</h3>
+            <p>The idea in plain words.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Analogy</h3>
+            <p>The idea explained through a comparison you already know.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Deep Dive</h3>
+            <p>The technical detail for readers who want more depth.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Love and Applaud</h3>
+            <p>Members can react with Love and Applaud. Reactions cost nothing.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="search-first" class="landing-section" aria-labelledby="search-title">
+        <h2 id="search-title">Search first, pay only for gaps</h2>
+        <div class="landing-panel">
+          <ul>
+            <li>A search checks title, tags and summary first, and it costs nothing.</li>
+            <li>Meaning-based search runs only when the first search finds no match.</li>
+            <li>Generation is offered only when no explainer matches.</li>
+          </ul>
+          <a class="landing-cta" href="#catalog">Search the catalog</a>
+        </div>
+      </section>
+
+      <section id="collaboration" class="landing-section" aria-labelledby="collab-title">
+        <h2 id="collab-title">Collaborate on a better version</h2>
+        <ol class="landing-steps landing-flow">
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Request</h3>
+            <p>A Member sends Request Collab with a reason and what to expand.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Freeze</h3>
+            <p>10 credits are frozen. They are held apart from the spendable balance.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Answer</h3>
+            <p>The creator is emailed and has 24 hours to accept or decline.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Decline or expire</h3>
+            <p>A decline, or no answer within 24 hours, refunds the 10 frozen credits in full.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">5</span>
+            <h3>Accept</h3>
+            <p>The 20-credit cost of v2 is split 50:50: 10 frozen credits from the requester, 10 from the creator.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">6</span>
+            <h3>Publish</h3>
+            <p>v2 publishes after the creator approves it, and v1 stays viewable.</p>
+          </li>
+        </ol>
+        <p class="landing-note">The creator and the requester appear as co-authors of the published v2. Frozen credits are held apart from the spendable balance. The creator needs 10 credits to accept and can decline instead.</p>
+      </section>
+
+      <section id="credits" class="landing-section" aria-labelledby="credits-title">
+        <h2 id="credits-title">Credits at a glance</h2>
+        <table class="credits-table">
+          <caption>What each action costs or earns</caption>
+          <thead>
+            <tr>
+              <th scope="col">What</th>
+              <th scope="col">Credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Starter grant after email confirmation, given once</th>
+              <td>100</td>
+            </tr>
+            <tr>
+              <th scope="row">Generate an explainer</th>
+              <td>20</td>
+            </tr>
+            <tr>
+              <th scope="row">Request a collab: frozen, refunded on decline or after 24 hours</th>
+              <td>10</td>
+            </tr>
+            <tr>
+              <th scope="row">Accept a collab: each side pays</th>
+              <td>10</td>
+            </tr>
+            <tr>
+              <th scope="row">Reach 100 points in Ghost Busters, once per 24 hours</th>
+              <td>10</td>
+            </tr>
+            <tr>
+              <th scope="row">Browse, search, watch and react</th>
+              <td>Free</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="landing-note">A collab request is answered within a 24-hour window. The starter grant is given once per account.</p>
+      </section>
+
+      <section id="ghost-busters" class="landing-section" aria-labelledby="ghost-title">
+        <h2 id="ghost-title">Ghost Busters</h2>
+        <div class="landing-panel landing-ghost">
+          <div>
+            <p>Ghosts glide over the catalog cards and eat them bite by bite. Click the ghosts to bust them. A Member who reaches 100 points earns 10 credits, at most once every 24 hours. Replays are free, and Guests can play too but earn no credits.</p>
+            <p>The Ghost Sign at the bottom-right of every page opens the game any time.</p>
+            <button type="button" class="landing-cta landing-cta-ghost" data-gb-launch>Play Ghost Busters</button>
+          </div>
+          <svg viewBox="0 0 32 32" width="120" height="120" aria-hidden="true" focusable="false">
+            <path d="M16 3C9.9 3 5 7.9 5 14v13l3.7-3 3.6 3 3.7-3 3.7 3 3.6-3 3.7 3V14C27 7.9 22.1 3 16 3z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="12" cy="14" r="2" fill="#000"/>
+            <circle cx="20" cy="14" r="2" fill="#000"/>
+            <ellipse cx="16" cy="19.5" rx="2.2" ry="1.6" fill="#000"/>
+          </svg>
+        </div>
+      </section>
+
+      <section id="puzzled-pixels" class="landing-section" aria-labelledby="pp-title">
+        <h2 id="pp-title">Puzzled Pixels</h2>
+        <div class="landing-panel pp-landing">
+          <div>
+            <p>A catalog scene image is torn into 12 pieces that are shuffled and rotated. Turn and drag each piece into place, with a reference image always visible. Logged-in, email-verified Members earn 1 to 3 credits for each completed puzzle, up to 10 credits per day. Guests can play but earn nothing.</p>
+            <button type="button" class="landing-cta landing-cta-ghost" data-pp-launch aria-label="Play Puzzled Pixels">Play Puzzled Pixels</button>
+          </div>
+          <svg viewBox="0 0 32 32" width="120" height="120" aria-hidden="true" focusable="false">
+            <path d="M16 3C8.8 3 3 8.4 3 15.2 3 21.6 8.3 27 15 27h1.6c1.5 0 2.4-1.6 1.7-2.9l-.4-.7c-.8-1.4.2-3.2 1.9-3.2H23c3.3 0 6-2.6 6-5.9C29 8.2 23.2 3 16 3z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="9.5" cy="14" r="2.2" fill="#ff6b6b" stroke="#000" stroke-width="1.2"/>
+            <circle cx="13" cy="8.5" r="2.2" fill="#ffc21a" stroke="#000" stroke-width="1.2"/>
+            <circle cx="19.5" cy="8.5" r="2.2" fill="#7ee081" stroke="#000" stroke-width="1.2"/>
+            <circle cx="23.5" cy="13" r="2.2" fill="#5bc8f5" stroke="#000" stroke-width="1.2"/>
+          </svg>
+        </div>
+      </section>
+
+      <section id="your-space" class="landing-section" aria-labelledby="space-title">
+        <h2 id="space-title">Your space</h2>
+        <ul class="landing-cards landing-cards-4">
+          <li class="feature-card">
+            <h3>Created by Me</h3>
+            <p>The explainers you published.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Collaborated</h3>
+            <p>Explainers you upgraded through an accepted collab.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Drafts</h3>
+            <p>Generated but unpublished explainers, ready to preview and publish later.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Collab Requests</h3>
+            <p>Requests you sent and requests waiting for your answer.</p>
+          </li>
+        </ul>
+        <div class="landing-panel">
+          <ul>
+            <li>A generated draft is never lost. It stays in Drafts until you publish it.</li>
+            <li>The activity panel is a private history of your generations, collab requests and responses, and credit freezes, refunds and settlements.</li>
+            <li>Your balance equals the credit ledger, and frozen credits are shown separately.</li>
+            <li>Only you can see your activity panel.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="leaderboard" class="landing-section" aria-labelledby="leaderboard-title">
+        <h2 id="leaderboard-title">Leaderboard</h2>
+        <ul class="landing-cards landing-cards-2">
+          <li class="feature-card">
+            <h3>Top Contributors</h3>
+            <p>Ranked by points: 2 per published explainer and 1 per approved collab.</p>
+          </li>
+          <li class="feature-card">
+            <h3>Top Ghost Busters</h3>
+            <p>Ranked by each Member's best single run.</p>
+          </li>
+        </ul>
+        <p class="landing-note">The boards show usernames and counts only. They are recognition and pay no credits.</p>
+        <button type="button" class="landing-cta landing-cta-alt" data-leaderboard-open>Open the leaderboard</button>
+      </section>
+
+      <section id="why-built" class="landing-why" aria-labelledby="why-title">
+        <h2 id="why-title">Why I built it</h2>
+        <p>Good explanations exist, but they are scattered across the internet and rewritten over and over. Finding one that fits the way you think often takes longer than learning the idea itself.</p>
+        <p>xplain it! gives each concept one shared home. It is explained once, well, in a few styles: simple, analogy and deep dive. Anyone can watch for free, and anyone can help upgrade an explainer so the next version is better than the last.</p>
+      </section>
+
+      <section id="built-with-kiro" class="landing-kiro" aria-labelledby="kiro-title">
+        <p class="landing-kiro-tag">Built for Kiroween 2026</p>
+        <h2 id="kiro-title">Made entirely with <mark>Kiro</mark></h2>
+        <p>Every part of xplain it! was built with Kiro: the PHP backend, the database, the video pipeline and this interface. I wrote the product rules as specs and steering files, and Kiro built from them, one feature at a time.</p>
+      </section>
+
+      <section id="get-started" class="landing-section landing-closing" aria-labelledby="start-title">
+        <h2 id="start-title">Ready to try it?</h2>
+        <p>Browsing needs no account. New accounts start with 100 credits.</p>
+        <a class="landing-cta" href="#catalog">Browse the catalog</a>
+      </section>
+    </section>
+    <!-- Catalog view: shown only for #catalog (or a ?q= search). Toggled by js/views.js -->
+    <section id="catalog-view" class="hero" aria-labelledby="catalog-title" hidden>
+      <h2 id="catalog-title">What concept do you want <mark>explained</mark>?</h2>
+      <div id="search-section" class="search-section" aria-label="Search">
+        <!-- Populated by js/search.js -->
+      </div>
+    </section>
+    <div class="workspace" hidden>
+      <section id="generator" class="generator-panel" aria-label="Generate an explainer"></section>
+      <section id="results" class="col col-results" aria-label="Search results"></section>
+    </div>
+    <!-- My Space (Created by Me, Collaborated, Drafts): built by js/myspace.js -->
+    <section id="my-space" class="my-space" aria-labelledby="my-space-title" hidden></section>
+  </main>
+  <!-- Ghost_Sign: always present on every view, outside the view containers. Wired by js/views.js -->
+  <button type="button" id="ghost-sign" class="ghost-sign" data-gb-launch aria-label="Play Ghost Busters">
+    <svg class="gb-sign-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path d="M16 3C9.9 3 5 7.9 5 14v13l3.7-3 3.6 3 3.7-3 3.7 3 3.6-3 3.7 3V14C27 7.9 22.1 3 16 3z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="12" cy="14" r="2" fill="#000"/>
+      <circle cx="20" cy="14" r="2" fill="#000"/>
+      <ellipse cx="16" cy="19.5" rx="2.2" ry="1.6" fill="#000"/>
+    </svg>
+    <span class="gb-sign-label">Ghost Busters</span>
+  </button>
+  <!-- Puzzled Pixels floating sign: stacked above the Ghost Busters sign. Wired by js/views.js ([data-pp-launch]) -->
+  <button type="button" id="pp-sign" class="pp-sign" data-pp-launch aria-label="Play Puzzled Pixels">
+    <svg class="pp-sign-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path d="M16 3C8.8 3 3 8.4 3 15.2 3 21.6 8.3 27 15 27h1.6c1.5 0 2.4-1.6 1.7-2.9l-.4-.7c-.8-1.4.2-3.2 1.9-3.2H23c3.3 0 6-2.6 6-5.9C29 8.2 23.2 3 16 3z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="9.5" cy="14" r="2.2" fill="#ff6b6b" stroke="#000" stroke-width="1.2"/>
+      <circle cx="13" cy="8.5" r="2.2" fill="#ffc21a" stroke="#000" stroke-width="1.2"/>
+      <circle cx="19.5" cy="8.5" r="2.2" fill="#7ee081" stroke="#000" stroke-width="1.2"/>
+      <circle cx="23.5" cy="13" r="2.2" fill="#5bc8f5" stroke="#000" stroke-width="1.2"/>
+    </svg>
+    <span class="pp-sign-label">Puzzled Pixels</span>
+  </button>
+  <!-- Story Book mode toggle: wired by js/storybook.js -->
+  <button type="button" id="storybook-toggle" class="sb-toggle" aria-pressed="false" aria-label="Open story book mode">
+    <svg class="sb-toggle-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path d="M4 6h10c1.1 0 2 .9 2 2v18c0-1.1-.9-2-2-2H4z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M28 6H18c-1.1 0-2 .9-2 2v18c0-1.1.9-2 2-2h10z" fill="#ffd84d" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <div id="ledger-backdrop" class="backdrop" hidden></div>
+  <aside id="ledger-drawer" class="drawer" role="dialog" aria-modal="true" aria-label="Credits and activity" aria-hidden="true">
+    <button type="button" class="drawer-close" id="ledger-close" aria-label="Close credits and activity">&times;</button>
+    <!-- Populated by js/ledger.js -->
+    <section id="ledger-panel" aria-label="Credits and activity"></section>
+  </aside>
+  <div id="modal-root"></div>
+  <!-- Reusable full-page loading overlay: use showLoader(message) / hideLoader() from js/loader.js -->
+  <div id="app-loader" class="app-loader" role="status" aria-live="polite" aria-hidden="true" hidden>
+    <div class="app-loader-card">
+      <div class="app-loader-logo" role="img" aria-label="xplain it!">
+        <!-- Static layers only. Motion comes from CSS (transform/opacity), see styles.css. -->
+        <svg style="position:relative;display:block;width:100%;height:auto" class="xit-layer" viewBox="0 0 640 220" aria-hidden="true" focusable="false">
+          <defs>
+            <text id="xit-word" x="320" y="150" text-anchor="middle" font-family="Pacifico, 'Brush Script MT', cursive" font-size="132">xplain it!</text>
+            <linearGradient id="xit-flow-a" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">
+              <stop offset="0" stop-color="#CFA0E4"/>
+              <stop offset="0.2" stop-color="#9ED8BC"/>
+              <stop offset="0.4" stop-color="#F6A98A"/>
+              <stop offset="0.6" stop-color="#A8D0EE"/>
+              <stop offset="0.8" stop-color="#F5DF72"/>
+              <stop offset="1" stop-color="#CFA0E4"/>
+            </linearGradient>
+            <linearGradient id="xit-flow-b" gradientUnits="userSpaceOnUse" x1="320" y1="0" x2="960" y2="0" spreadMethod="repeat">
+              <stop offset="0" stop-color="#CFA0E4"/>
+              <stop offset="0.2" stop-color="#9ED8BC"/>
+              <stop offset="0.4" stop-color="#F6A98A"/>
+              <stop offset="0.6" stop-color="#A8D0EE"/>
+              <stop offset="0.8" stop-color="#F5DF72"/>
+              <stop offset="1" stop-color="#CFA0E4"/>
+            </linearGradient>
+            <linearGradient id="xit-shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+              <stop offset="0.5" stop-color="#fff" stop-opacity="0.75"/>
+              <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="xit-clip"><use href="#xit-word"/></clipPath>
+          </defs>
+          <!-- soft colored drop shadow -->
+          <use href="#xit-word" transform="translate(7 8)" fill="url(#xit-flow-a)" stroke="url(#xit-flow-a)" stroke-width="9" stroke-linejoin="round" opacity="0.55"/>
+          <!-- dark outline + color fill -->
+          <use href="#xit-word" fill="url(#xit-flow-a)" stroke="#362844" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill"/>
+        </svg>
+        <!-- color flow: second gradient phase crossfades in and out (opacity only) -->
+        <svg style="position:absolute;top:0;left:0;width:100%;height:100%" class="xit-layer xit-flow" viewBox="0 0 640 220" aria-hidden="true" focusable="false">
+          <use href="#xit-word" fill="url(#xit-flow-b)"/>
+        </svg>
+        <!-- static glass rim and glossy sheen -->
+        <svg style="position:absolute;top:0;left:0;width:100%;height:100%" class="xit-layer" viewBox="0 0 640 220" aria-hidden="true" focusable="false">
+          <g clip-path="url(#xit-clip)">
+            <use href="#xit-word" transform="translate(-2 -3)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" opacity="0.5"/>
+            <rect x="0" y="40" width="640" height="48" fill="#fff" opacity="0.18"/>
+          </g>
+        </svg>
+        <!-- light sweep: two clipped glints alternate by opacity -->
+        <svg style="position:absolute;top:0;left:0;width:100%;height:100%" class="xit-layer xit-shine xit-shine-a" viewBox="0 0 640 220" aria-hidden="true" focusable="false">
+          <g clip-path="url(#xit-clip)"><rect x="110" y="0" width="120" height="220" fill="url(#xit-shine)" transform="skewX(-18)"/></g>
+        </svg>
+        <svg style="position:absolute;top:0;left:0;width:100%;height:100%" class="xit-layer xit-shine xit-shine-b" viewBox="0 0 640 220" aria-hidden="true" focusable="false">
+          <g clip-path="url(#xit-clip)"><rect x="330" y="0" width="120" height="220" fill="url(#xit-shine)" transform="skewX(-18)"/></g>
+        </svg>
+      </div>
+      <p id="app-loader-msg" class="app-loader-msg">Loading...</p>
+    </div>
+  </div>
+  <script src="js/loader.js?v=1.3" defer></script>
+  <script src="js/views.js?v=1.9" defer></script>
+  <script src="js/api.js?v=2.1" defer></script>
+  <script src="js/auth.js?v=4.5" defer></script>
+  <script src="js/generator.js?v=1.8" defer></script>
+  <script src="js/modal.js?v=1.2" defer></script>
+  <script src="js/storybook.js?v=1.9" defer></script>
+  <script src="js/leaderboard.js?v=1.4" defer></script>
+  <script src="js/ghostsound.js?v=1.2" defer></script>
+  <script src="js/ghostbusters.js?v=2.8" defer></script>
+  <script src="js/puzzledpixels.js?v=1.8" defer></script>
+  <script src="js/reactions.js?v=1.2" defer></script>
+  <script src="js/cards.js?v=1.6" defer></script>
+  <script src="js/player.js?v=2.0" defer></script>
+  <script src="js/studio.js?v=1.9" defer></script>
+  <script src="js/myspace.js?v=2.1" defer></script>
+  <script src="js/collab.js?v=1.1" defer></script>
+  <script src="js/search.js?v=3.2" defer></script>
+  <script src="js/ledger.js?v=3.8" defer></script>
+  <script src="js/drawer.js?v=2.2" defer></script>
+</body>
+</html>

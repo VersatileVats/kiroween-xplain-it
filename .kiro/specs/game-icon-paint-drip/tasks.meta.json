@@ -1,0 +1,1148 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Rebuild the ghost SVG in `#ghost-sign`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044644983
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044654477
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044695855
+      }
+    ],
+    "1.2 Add the single drop to the palette SVG in `#pp-sign`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044645127
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044701891
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044742254
+      }
+    ],
+    "2.1 Add the static and reduced-motion styles after the \"Floating game signs\" block": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044645207
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044654966
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044696337
+      }
+    ],
+    "2.2 Add the keyframes using the timeline percentages in the design": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044645313
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044702287
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044742664
+      }
+    ],
+    "3.1 Implement the gate IIFE from the design": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044645383
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044655504
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044696867
+      }
+    ],
+    "4.1 Add the script tag and bump the stylesheet version": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044645423
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044747404
+      },
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044774322
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045827442
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117733
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047321733
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047399853
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016701
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049233449
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049315936
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148868
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053400707
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053494036
+      }
+    ],
+    "7. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045858193
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117782
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047406720
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047456529
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016734
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049321733
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049349073
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148917
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053500477
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053528194
+      }
+    ],
+    "3. Create the gate script `public/js/paintdrip.js`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044696920
+      }
+    ],
+    "1. Add paint markup to the icons in `public/index.html`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044742300
+      }
+    ],
+    "2. Add paint styles to `public/css/styles.css`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044742712
+      }
+    ],
+    "4. Wire the script and bump versions in `public/index.html`": [
+      {
+        "executionId": "ba4dbca3-9508-4c9e-b5cc-15e1f1889043",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796044774401
+      }
+    ],
+    "1.1 Replace the four coat rects in the ghost SVG with one": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555118
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045560826
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045668926
+      }
+    ],
+    "1.2 Keep the single `pd-drop` path in the palette SVG": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555204
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045676744
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045730666
+      }
+    ],
+    "2.1 Remove the float and the old paint rules": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555266
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045561766
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045670196
+      }
+    ],
+    "2.2 Add the new rules and keyframes": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555327
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045676091
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045730271
+      }
+    ],
+    "3.1 Implement the color rotation": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555393
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045562048
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045669918
+      }
+    ],
+    "4.1 Bump the cache-busting query strings": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045555474
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045736333
+      },
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045764272
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117694
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047287812
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047315906
+      }
+    ],
+    "3. Add color rotation to `public/js/paintdrip.js`": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045669972
+      }
+    ],
+    "2. Rework the paint styles in `public/css/styles.css`": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045730340
+      }
+    ],
+    "1. Rework the paint markup in `public/index.html`": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045730727
+      }
+    ],
+    "4. Bump versions in `public/index.html`": [
+      {
+        "executionId": "d39d5371-4a13-4e7e-b295-25bb0f015dd7",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796045764369
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047315973
+      }
+    ],
+    "1.1 Add coat variants, umbrellas and faces to the ghost SVG": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117514
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047128979
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047193177
+      }
+    ],
+    "1.2 Add drop variants to the palette SVG": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117574
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047200928
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047282018
+      }
+    ],
+    "2.1 Add static rules, variant animation rules and the inactive-variant rules": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117605
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047129980
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047194578
+      }
+    ],
+    "2.2 Add the variant keyframes": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117638
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047201238
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047281889
+      }
+    ],
+    "3.1 Implement `block(first)` and call it at each cycle start": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047117667
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047130418
+      },
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047194177
+      }
+    ],
+    "3. Add the per-cycle block choice to `public/js/paintdrip.js`": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047194206
+      }
+    ],
+    "2. Add the Umbrella_Block styles to `public/css/styles.css`": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047281978
+      }
+    ],
+    "1. Add the Umbrella_Block markup to `public/index.html`": [
+      {
+        "executionId": "50ba3b57-2b90-4280-960e-768cfff1765a",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796047282056
+      }
+    ],
+    "1.1 Add the shared symbols to the ghost `<defs>`": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016370
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049023793
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049080421
+      }
+    ],
+    "1.2 Replace the umbrella, face and laugh elements with `<use>` groups": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016471
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049088133
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049154391
+      }
+    ],
+    "2.1 Update the static rules and the animation-name rules": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016509
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049024469
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049081042
+      }
+    ],
+    "2.2 Update the variant visibility rules and the reduced-motion handling": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016553
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049088191
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049155097
+      }
+    ],
+    "3.1 Remove `pd-nf`, add the mood and tear keyframes, and move the blocked-drop stop": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016596
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049161598
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049227241
+      }
+    ],
+    "4.1 Bump the cache-busting query string in `public/index.html`": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049016672
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049162107
+      },
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049227727
+      }
+    ],
+    "1. Update the ghost SVG markup in `public/index.html`": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049154440
+      }
+    ],
+    "2. Update the paint rules in `public/css/styles.css`": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049155135
+      }
+    ],
+    "3. Update the keyframes in `public/css/styles.css`": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049227281
+      }
+    ],
+    "4. Bump the stylesheet version": [
+      {
+        "executionId": "20d20c65-ff7f-47be-bb43-b79b55d4847e",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796049227773
+      }
+    ],
+    "1. Remove the Tear and add the two Thought_Bubble elements in `public/index.html`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051628962
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051643833
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051691035
+      }
+    ],
+    "2.1 Remove the Tear from the static and animation-name rules": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629001
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051644248
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051690337
+      }
+    ],
+    "2.2 Add the Thought_Bubble static rules, per-bubble animation-name rules, hide rules and reduced-motion override": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629036
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051697967
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051763682
+      }
+    ],
+    "3.1 Add `pd-bubble-happy` and `pd-bubble-painted`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629103
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051771336
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051818191
+      }
+    ],
+    "4.1 Replace `block()` with the fixed Umbrella_Schedule": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629141
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051698652
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051764468
+      }
+    ],
+    "4.2 Add the Bubble_Line selection and text write": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629185
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051771604
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051818536
+      }
+    ],
+    "5.1 Bump both `?v=` query strings in `public/index.html`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629236
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051825020
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051853603
+      }
+    ],
+    "6. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629272
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051859742
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051972968
+      }
+    ],
+    "8. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051629313
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051979050
+      },
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796052009572
+      }
+    ],
+    "2. Remove the Tear rules and add the Thought_Bubble styles in `public/css/styles.css`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051763736
+      }
+    ],
+    "3. Add the Thought_Bubble keyframes in `public/css/styles.css`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051818255
+      }
+    ],
+    "4. Replace the random Umbrella_Block choice and add bubble line selection in `public/js/paintdrip.js`": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051818570
+      }
+    ],
+    "5. Bump the cache-busting version strings": [
+      {
+        "executionId": "6f3b12c1-c052-405f-a6ee-a9fd5fb9d200",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796051853649
+      }
+    ],
+    "1. Update the face defs and remove the bubble dots in `public/index.html`": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148610
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053156795
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053238302
+      }
+    ],
+    "2.1 Resize the ghost, move the palette and recompute the drop variables": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148679
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053245679
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053344179
+      }
+    ],
+    "2.2 Remove the bubble dots, reposition and narrow the bubbles": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148714
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053351271
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053394447
+      }
+    ],
+    "3. Replace the line choice with the new lines and shuffle-bags in `public/js/paintdrip.js`": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148743
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053156835
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053238787
+      }
+    ],
+    "4. Bump the cache-busting version strings in `public/index.html`": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053148791
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053246197
+      },
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053344809
+      }
+    ],
+    "2. Update the icon sizes, palette offset, drop travel and bubble rules in `public/css/styles.css`": [
+      {
+        "executionId": "85bb6af3-c7e8-44bd-8bd6-d0abf25e1177",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796053394499
+      }
+    ],
+    "1.1 Replace the single ghost SVG with the trio SVG in `public/index.html`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054432832
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054445786
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054526504
+      }
+    ],
+    "1.2 Add the trio width and bob CSS in `public/css/styles.css`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054432888
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054445850
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054527503
+      }
+    ],
+    "2.1 Wrap the palette art in `public/index.html`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054432942
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054534879
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054608220
+      }
+    ],
+    "2.2 Add the turn CSS and the first-drop wait in `public/css/styles.css`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054432979
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054535580
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054607951
+      }
+    ],
+    "2.3 Add the turn counter in `public/js/paintdrip.js`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054433027
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054445919
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054528003
+      }
+    ],
+    "3. Bump the cache-busting version strings in `public/index.html`": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054433069
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054614698
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054644264
+      }
+    ],
+    "4. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054433157
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054650834
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054775812
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055367211
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055494981
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055549989
+      }
+    ],
+    "6. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054433192
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054782211
+      },
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054811616
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055367256
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055555765
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055588024
+      }
+    ],
+    "1. Add the Ghost_Trio to the Ghost Busters landing section": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054527576
+      }
+    ],
+    "2. Add the Palette_Turn": [
+      {
+        "executionId": "8f42a268-b4bd-44b6-9ddd-e450ea1fc8ef",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796054608253
+      }
+    ],
+    "1. Replace the landing ghost markup with the Tri_Ghost in `public/index.html`": [
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055367011
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055386017
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055458595
+      }
+    ],
+    "2. Replace the trio CSS with the Tri_Ghost bob in `public/css/styles.css`": [
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055367054
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055386286
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055458851
+      }
+    ],
+    "3. Bump the stylesheet cache-busting version string in `public/index.html`": [
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055367142
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055465429
+      },
+      {
+        "executionId": "1e760b1b-d321-4e5f-a6b7-7a096c3eb426",
+        "chatSessionId": "sess_b7de82d6-2aef-429e-830b-d77290e7893f",
+        "timestamp": 1796055494327
+      }
+    ],
+    "5.1 Update `tests/PaintDripAssetsTest.php` for the Tri_Ghost": [
+      {
+        "executionId": "b5a77ae4-60f0-49af-9972-e61735fbf191",
+        "chatSessionId": "sess_8591a9af-3959-4c93-b5a1-688bb0f5e0d9",
+        "timestamp": 1796055667986
+      },
+      {
+        "executionId": "b5a77ae4-60f0-49af-9972-e61735fbf191",
+        "chatSessionId": "sess_8591a9af-3959-4c93-b5a1-688bb0f5e0d9",
+        "timestamp": 1796055775271
+      }
+    ],
+    "5. Update the automated asset checks": [
+      {
+        "executionId": "b5a77ae4-60f0-49af-9972-e61735fbf191",
+        "chatSessionId": "sess_8591a9af-3959-4c93-b5a1-688bb0f5e0d9",
+        "timestamp": 1796055775311
+      }
+    ]
+  }
+}

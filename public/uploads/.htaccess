@@ -1,0 +1,45 @@
+# Deployed layout: public/ -> <Web_Root>/, so this file lives at <Web_Root>/uploads/.htaccess
+# Generated media only. Static assets are served; nothing here may execute.
+# Apache 2.4 syntax.
+
+Options -Indexes -ExecCGI
+
+# Disable script handlers/types for anything in this directory.
+RemoveHandler .php .phtml .pht .phar .php3 .php4 .php5 .php7 .php8 .phps .cgi .pl .py .sh
+RemoveType .php .phtml .pht .phar .php3 .php4 .php5 .php7 .php8 .phps
+
+# Narration audio is served as static WAV; nothing below denies it.
+AddType audio/wav .wav
+
+# Explainer videos recorded in the browser and uploaded as static files.
+AddType video/mp4 .mp4
+AddType video/webm .webm
+
+# Scene illustrations (uploads/scenes/) are served as static images.
+AddType image/png .png
+AddType image/jpeg .jpg .jpeg
+AddType image/webp .webp
+
+# Hotlink / direct-access guard: media loads only when the request comes from a page on this
+# same host. Typing the URL in a new tab sends no Referer (and Sec-Fetch-Dest: document), so it is refused.
+# The Referer host must equal the Host header (the \1 backreference), http or https, any port.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_REFERER}@%{HTTP_HOST} !^https?://([^/]+)/.*@\1$ [NC,OR]
+    RewriteCond %{HTTP:Sec-Fetch-Dest} ^(document|iframe|frame|embed|object)$ [NC]
+    RewriteRule \.(mp4|webm|wav|png|jpe?g|webp)$ - [F,L,NC]
+</IfModule>
+# Keep browsers and proxies from storing a shared copy keyed without the Referer check.
+<IfModule mod_headers.c>
+    Header append Vary Referer
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>
+# Deny script-like names outright, including double extensions such as shell.php.jpg.
+<FilesMatch "(?i)\.(php[0-9]*|phtml|pht|phar|phps|cgi|pl|py|sh|htaccess)(\.|$)">
+    Require all denied
+</FilesMatch>
+
+# Hidden files (e.g. .env) are never served from here.
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,182 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Write bug condition exploration tests": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039367
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869047216
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869132454
+      }
+    ],
+    "2. Write preservation property tests (BEFORE implementing fix)": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039495
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869137492
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869216390
+      }
+    ],
+    "3.1 Fix (a): smooth, larger loader": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039535
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869222746
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869363800
+      }
+    ],
+    "3.2 Fix (b): additive migration and schema": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039616
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869368727
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869435005
+      }
+    ],
+    "3.3 Fix (b): server logic, endpoint, read path and Studio UI": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039666
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869445142
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869848142
+      }
+    ],
+    "3.4 Fix (c): reload the catalog on re-entry": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039690
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869853221
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869897561
+      }
+    ],
+    "3.5 Fix (d): clearing the search input restores the full catalog": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039731
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869898092
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869936642
+      }
+    ],
+    "3.6 Verify bug condition exploration tests now pass": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039756
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869940205
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869978348
+      }
+    ],
+    "3.7 Verify preservation tests still pass": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039780
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869978563
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795870061740
+      }
+    ],
+    "4. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795869039811
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795870067048
+      },
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795870172410
+      }
+    ],
+    "3. Fix for loader lag and size, missing thumbnail choice, stale catalog and uncleared search": [
+      {
+        "executionId": "879a23a6-7e47-493d-a5ca-b5b7a837adf4",
+        "chatSessionId": "sess_98864361-5184-4af4-a567-7304b34ce084",
+        "timestamp": 1795870061782
+      }
+    ]
+  }
+}

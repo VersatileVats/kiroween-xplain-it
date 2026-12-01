@@ -1,0 +1,134 @@
+{
+  "when": "2026-11-29T17:50:51.240Z",
+  "browser": "msedge",
+  "version": "158.0.4370.45",
+  "base": "http://localhost:8000/",
+  "runs": [
+    {
+      "size": "1280x720",
+      "notes": [],
+      "loaderHidden": true,
+      "toggleVisible": true,
+      "bookOpen": true,
+      "audioStatus": null,
+      "audioProbeAfterToggle": {
+        "created": 1,
+        "states": [
+          "created:running",
+          "running"
+        ],
+        "ctxState": "running"
+      },
+      "audioProbeAfterTurn": {
+        "created": 1,
+        "starts": 2,
+        "states": [
+          "created:running",
+          "running"
+        ],
+        "ctxState": "running"
+      },
+      "audioStatusAfterTurn": null,
+      "counter": "2 / 14",
+      "soundToggle": {
+        "before": "Sound on",
+        "after": "Sound on",
+        "ariaPressed": "true",
+        "ariaLabel": "Unmute page sound"
+      },
+      "sbBuildMs": [],
+      "audioRequests": [
+        {
+          "url": "/audio/page-flip-1.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 6730
+        },
+        {
+          "url": "/audio/page-flip-2.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 4013
+        },
+        {
+          "url": "/audio/page-flip-3.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 2341
+        }
+      ],
+      "consoleWarnings": [
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "failedRequests": [
+        "500 /api/credits.php?action=me",
+        "500 /api/explainers.php?limit=6&offset=0"
+      ]
+    },
+    {
+      "size": "390x844",
+      "notes": [],
+      "loaderHidden": true,
+      "toggleVisible": true,
+      "bookOpen": true,
+      "audioStatus": null,
+      "audioProbeAfterToggle": {
+        "created": 1,
+        "states": [
+          "created:running",
+          "running"
+        ],
+        "ctxState": "running"
+      },
+      "audioProbeAfterTurn": {
+        "created": 1,
+        "starts": 2,
+        "states": [
+          "created:running",
+          "running"
+        ],
+        "ctxState": "running"
+      },
+      "audioStatusAfterTurn": null,
+      "counter": "2 / 14",
+      "soundToggle": {
+        "before": "Sound on",
+        "after": "Sound on",
+        "ariaPressed": "true",
+        "ariaLabel": "Unmute page sound"
+      },
+      "sbBuildMs": [],
+      "audioRequests": [
+        {
+          "url": "/audio/page-flip-1.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 6730
+        },
+        {
+          "url": "/audio/page-flip-2.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 4013
+        },
+        {
+          "url": "/audio/page-flip-3.mp3",
+          "status": 200,
+          "contentType": "audio/mpeg",
+          "bytes": 2341
+        }
+      ],
+      "consoleWarnings": [
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "failedRequests": [
+        "500 /api/credits.php?action=me",
+        "500 /api/explainers.php?limit=6&offset=0"
+      ]
+    }
+  ]
+}

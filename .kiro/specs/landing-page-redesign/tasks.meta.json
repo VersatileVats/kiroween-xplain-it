@@ -1,0 +1,387 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Verify the co-author claim before it is published": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941870913
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941879911
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941922187
+      }
+    ],
+    "2.1 Append new rules to the `/* Landing intro */` block in `public/css/styles.css`": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871013
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941926491
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941980595
+      }
+    ],
+    "3.1 Build sections 1 to 5 (Hero, How it works, Inside an explainer, Search first, Collaborate)": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871070
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941985234
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942045305
+      }
+    ],
+    "3.2 Build sections 6 to 12 (Credits, Ghost Busters, Your space, Leaderboard, Why I built it, Made with Kiro, Closing CTA)": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871123
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942049725
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942117934
+      }
+    ],
+    "3.3 Bump the stylesheet cache-busting version": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871192
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942122145
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942143350
+      }
+    ],
+    "4.1 Update `tests/GhostSignMarkupTest.php` for the second `data-gb-launch` element": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871283
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942147890
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942242561
+      }
+    ],
+    "4.2 Create `tests/LandingPageContentTest.php`": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871334
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942148409
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942243050
+      }
+    ],
+    "5. Checkpoint - Run the PHPUnit suite": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941871387
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942247446
+      },
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942319612
+      }
+    ],
+    "2. Add landing CSS": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795941980659
+      }
+    ],
+    "3. Rewrite the `#landing` markup in `public/index.html`": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942143386
+      }
+    ],
+    "4. Update and add automated tests": [
+      {
+        "executionId": "55e0ac53-3ceb-40c9-af5e-af2c28c1018d",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942243099
+      }
+    ],
+    "6.1 Fix the half-visible \"Inside an explainer\" section at first load": [
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942632962
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942639738
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942693637
+      }
+    ],
+    "6.2 Put the Collaborate step number and heading on one line": [
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942633044
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942693732
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942735310
+      }
+    ],
+    "6.3 Re-lay out \"Your space\"": [
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942633096
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942735727
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942780760
+      }
+    ],
+    "6.4 Bump `styles.css?v=` in `public/index.html` by 0.1 and update `tests/LandingPageContentTest.php` only if a column-rule assertion needs to change; run `php vendor/phpunit/phpunit/phpunit --exclude-group db,live`.": [
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942633146
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942786655
+      },
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942838678
+      }
+    ],
+    "6. Layout rework from review feedback": [
+      {
+        "executionId": "ecad4342-e4d3-41a7-a043-250aaa136a14",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795942838742
+      }
+    ],
+    "7.1 Remove the large vertical gaps between landing sections": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943360313
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943366214
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943421107
+      }
+    ],
+    "7.2 Make Why I built it use the full container width": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943360389
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943421196
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943456980
+      }
+    ],
+    "7.3 Cut the empty space after the closing CTA": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943360457
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943457488
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943502468
+      }
+    ],
+    "7.4 Rework the Collaborate Accept card copy": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943360511
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943503074
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943535734
+      }
+    ],
+    "7.5 Bump styles.css?v= by 0.1 in public/index.html and run the PHPUnit suite (--exclude-group db,live, output redirected to a file)": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943360565
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943536304
+      },
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943576890
+      }
+    ],
+    "7. Spacing and copy rework from second review": [
+      {
+        "executionId": "cbc5340a-d9c8-444d-b5d7-a97fe2214040",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943576961
+      }
+    ],
+    "8.1 Make the hero fill exactly the first screen": [
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943892492
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943898256
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944055224
+      }
+    ],
+    "8.2 Trim the Earn step text in How it works": [
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943892556
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944055534
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944098808
+      }
+    ],
+    "8.3 Bump styles.css?v= by 0.1 in public/index.html and run the PHPUnit suite (--exclude-group db,live, output redirected to a file)": [
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795943892621
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944099580
+      },
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944158023
+      }
+    ],
+    "8. Hero-only first screen and shorter Earn card": [
+      {
+        "executionId": "1dd7292f-d2ef-4dc5-9775-74ab51157d41",
+        "chatSessionId": "sess_3ef6cf7d-2184-4dac-a25b-1c5f54c791b6",
+        "timestamp": 1795944158067
+      }
+    ]
+  }
+}

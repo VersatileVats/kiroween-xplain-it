@@ -1,0 +1,17 @@
+composer : > phpunit --exclude-group db,live tests/RouterRangeTest.php
+At line:1 char:1
++ composer run test:nodb -- tests/RouterRangeTest.php > out_range.txt 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (> phpunit --exc...erRangeTest.php:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+PHPUnit 10.5.67 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.3
+Configuration: E:\final projects\kiroween\phpunit.xml
+
+........                                                            8 / 8 (100%)
+
+Time: 00:02.058, Memory: 10.00 MB
+
+OK (8 tests, 175 assertions)

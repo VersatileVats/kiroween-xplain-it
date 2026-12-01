@@ -1,0 +1,52 @@
+{
+  "description": "Production bundle for manual upload to Hostinger. Destinations are relative to the Web_Root (public_html).",
+  "output_dir": "dist",
+  "mappings": [
+    { "from": "public/",  "to": "" },
+    { "from": "api/",     "to": "api/" },
+    { "from": "api/lib/", "to": "api/lib/" },
+    { "from": "logs/",    "to": "logs/" }
+  ],
+  "exclude": [
+    "sql/",
+    "tests/",
+    ".kiro/",
+    "DEPLOY.md",
+    ".env",
+    ".env.*",
+    "config.local.php",
+    "vendor/",
+    "composer.*",
+    "docker/",
+    "docker-compose*",
+    "docker-compose.override*",
+    "*.local.php",
+    "Dockerfile*",
+    ".dockerignore",
+    "scripts/",
+    "router.php",
+    "public/uploads/*",
+    "logs/*",
+    "*.gitkeep"
+  ],
+  "manual_import_sql": [
+    "sql/schema.sql",
+    "sql/migrations/001_video_search_and_studio.sql",
+    "sql/migrations/002_email_verification.sql",
+    "sql/migrations/003_collab_and_activity.sql",
+    "sql/migrations/004_thumbnail_scene_index.sql",
+    "sql/migrations/006_ghost_sessions.sql",
+    "sql/migrations/007_puzzle_rounds.sql",
+    "sql/seed.sql"
+  ],
+  "include_override": [
+    "public/uploads/.htaccess",
+    "logs/.htaccess",
+    "api/ghost-quest.php",
+    "api/lib/ghost_service.php",
+    "api/lib/leaderboard_service.php",
+    "public/js/ghostbusters.js",
+    "public/js/ghostsound.js",
+    "public/js/leaderboard.js"
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>xplain it! thumbnail (3:2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  /* Render at 1500x1000 CSS px (3:2). Screenshot at device scale 2 gives 3000x2000. */
+  html, body { margin: 0; width: 1500px; height: 1000px; overflow: hidden; }
+  body {
+    position: relative;
+    background-color: #FAF6EE;
+    background-image: radial-gradient(rgba(20,20,20,0.14) 1.6px, transparent 1.7px);
+    background-size: 28px 28px;
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    color: #141414;
+  }
+  .frame {
+    position: absolute; inset: 36px;
+    border: 5px solid #141414; border-radius: 22px;
+    box-shadow: 10px 10px 0 #141414;
+    background: rgba(250,246,238,0.88);
+  }
+  .eyebrow {
+    position: absolute; top: 120px; left: 50%; transform: translateX(-50%) rotate(-2deg);
+    padding: 8px 20px; background: #7AE582; border: 4px solid #141414; border-radius: 10px;
+    box-shadow: 5px 5px 0 #141414;
+    font: 700 26px "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
+  }
+  .logo { position: absolute; top: 190px; left: 50%; width: 1260px; transform: translateX(-50%); }
+  .logo svg { overflow: visible; display: block; width: 100%; height: auto; }
+  .tag {
+    position: absolute; top: 680px; left: 0; right: 0; text-align: center;
+    font: 800 58px/1.1 "Bricolage Grotesque", sans-serif; letter-spacing: -.03em;
+  }
+  .tag mark { background: #FFBE0B; color: #141414; padding: 0 14px; border-radius: 10px; }
+  .chips { position: absolute; top: 810px; left: 0; right: 0; display: flex; justify-content: center; gap: 24px; }
+  .chip {
+    padding: 10px 24px; border: 4px solid #141414; border-radius: 999px; box-shadow: 5px 5px 0 #141414;
+    font: 700 28px "JetBrains Mono", monospace; color: #141414;
+  }
+  .c1 { background: #4CC9F0; transform: rotate(-2deg); }
+  .c2 { background: #FF6B6B; transform: rotate(1.5deg); }
+  .c3 { background: #7AE582; transform: rotate(-1deg); }
+  .c4 { background: #FFBE0B; transform: rotate(2deg); }
+</style>
+</head>
+<body>
+  <div class="frame"></div>
+  <div class="eyebrow">Kiroween 2026</div>
+  <div class="logo">
+    <svg viewBox="0 0 640 220" aria-hidden="true">
+      <defs>
+        <text id="xit-word" x="320" y="150" text-anchor="middle" font-family="Pacifico, 'Brush Script MT', cursive" font-size="132">xplain it!</text>
+        <linearGradient id="xit-flow-a" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">
+          <stop offset="0" stop-color="#CFA0E4"/>
+          <stop offset="0.2" stop-color="#9ED8BC"/>
+          <stop offset="0.4" stop-color="#F6A98A"/>
+          <stop offset="0.6" stop-color="#A8D0EE"/>
+          <stop offset="0.8" stop-color="#F5DF72"/>
+          <stop offset="1" stop-color="#CFA0E4"/>
+        </linearGradient>
+        <linearGradient id="xit-shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset="0.5" stop-color="#fff" stop-opacity="0.75"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="xit-clip"><use href="#xit-word"/></clipPath>
+      </defs>
+      <use href="#xit-word" transform="translate(7 8)" fill="url(#xit-flow-a)" stroke="url(#xit-flow-a)" stroke-width="9" stroke-linejoin="round" opacity="0.55"/>
+      <use href="#xit-word" fill="url(#xit-flow-a)" stroke="#362844" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill"/>
+      <g clip-path="url(#xit-clip)">
+        <use href="#xit-word" transform="translate(-2 -3)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" opacity="0.5"/>
+        <rect x="0" y="40" width="640" height="48" fill="#fff" opacity="0.18"/>
+        <rect x="250" y="0" width="120" height="220" fill="url(#xit-shine)" transform="skewX(-18)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="tag">Learn anything in <mark>30 seconds</mark></div>
+  <div class="chips">
+    <span class="chip c1">Search first</span>
+    <span class="chip c2">Collab v1 &rarr; v2</span>
+    <span class="chip c3">Earn credits</span>
+    <span class="chip c4">Community-owned</span>
+  </div>
+</body>
+</html>
+

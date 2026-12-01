@@ -1,0 +1,16 @@
+# Deployed layout: public/ -> <Web_Root>/ (this file), api/ -> <Web_Root>/api/
+# Safety net: these paths must never be served even if uploaded to the Web_Root by mistake.
+# Apache 2.4 (mod_authz_core, mod_alias). Unconditional on purpose so a missing module fails closed (500), not open.
+
+Options -Indexes
+
+# Config, SQL, docs, Composer files, and all dotfiles (matches in any subdirectory, e.g. api/.env).
+# .well-known stays reachable (e.g. TLS validation); it is a directory so it is not matched by name here.
+<FilesMatch "^(\.(?!well-known$).*|config\.local\.php|composer\.json|composer\.lock|.*\.(sql|md))$">
+    Require all denied
+</FilesMatch>
+
+# Dev/private directories at the Web_Root: respond 403.
+RedirectMatch 403 ^/(vendor|tests|sql)(/|$)
+# Dot-directories such as .git and .kiro.
+RedirectMatch 403 ^/\.(?!well-known(/|$))

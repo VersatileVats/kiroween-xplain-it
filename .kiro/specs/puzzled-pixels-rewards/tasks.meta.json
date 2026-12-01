@@ -1,0 +1,577 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the migration and mirror it in the schema": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963668832
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963678713
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963783780
+      }
+    ],
+    "1.2 List migration 007 in the import order docs": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963668977
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963789089
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963869824
+      }
+    ],
+    "2.1 Add `puzzle_reward` to the registries": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669050
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963679210
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963783861
+      }
+    ],
+    "3.1 Implement `puzzle_start_rotations` and `puzzle_minimum_turns`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669126
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963680007
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963784356
+      }
+    ],
+    "4.1 Create `api/lib/puzzle_round_service.php` with constants and pure functions": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669175
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963789592
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963870616
+      }
+    ],
+    "5.1 Implement `puzzle_round_start`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669221
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963877005
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963922017
+      }
+    ],
+    "5.2 Implement `puzzle_round_finish` and `puzzle_paid_today`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669269
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963922275
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963981881
+      }
+    ],
+    "5.3 Implement `puzzle_round_abandon`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669311
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963982030
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964013851
+      }
+    ],
+    "6.1 Implement the board in `api/lib/leaderboard_service.php`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669354
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963790410
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963871213
+      }
+    ],
+    "7.1 Extend `api/ghost-quest.php`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669394
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964017069
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964073984
+      }
+    ],
+    "8. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669447
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964078295
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964849723
+      }
+    ],
+    "9.1 Start from the server and keep rotations on shuffle": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669501
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964849854
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964907127
+      }
+    ],
+    "9.2 Count turns and wrong drops": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669555
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964907690
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964962478
+      }
+    ],
+    "9.3 Send the finish call and render the win screen": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669634
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964962881
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965029002
+      }
+    ],
+    "9.4 Add the give-up call and Play again": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669677
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965029109
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965059746
+      }
+    ],
+    "10.1 Add the puzzles board tab": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669725
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963790931
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963869406
+      }
+    ],
+    "10.2 Label the ledger entry and hide the activity event": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669769
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963791440
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963869505
+      }
+    ],
+    "11.1 Edit `public/index.html`": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669820
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965064350
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965097453
+      }
+    ],
+    "12.1 Update the steering files": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669870
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963680555
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963783629
+      }
+    ],
+    "12.2 Mark the original spec as superseded": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669915
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963680999
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963784795
+      }
+    ],
+    "13. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963669977
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965102203
+      },
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965219611
+      }
+    ],
+    "2. Register the entry type and the activity event": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963783916
+      }
+    ],
+    "3. Add the pure rotation functions to the Puzzle Service": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963784406
+      }
+    ],
+    "12. Update steering files and the original spec": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963784861
+      }
+    ],
+    "10. Update the leaderboard and ledger scripts": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963869558
+      }
+    ],
+    "1. Add the Puzzle Rounds table and register it in the docs": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963869870
+      }
+    ],
+    "4. Add the pure scoring rules to the Puzzle Round Service": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963870669
+      }
+    ],
+    "6. Add the puzzles leaderboard board": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795963871262
+      }
+    ],
+    "5. Add the database-backed Round functions": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964013909
+      }
+    ],
+    "7. Add the thin endpoint actions": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795964074075
+      }
+    ],
+    "9. Update the Puzzled Pixels browser script": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965059846
+      }
+    ],
+    "11. Update the landing text and cache-busting values": [
+      {
+        "executionId": "8699dfa5-0429-4fa9-acdd-dd807f7e3df5",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965097533
+      }
+    ],
+    "14.1 Raise the panel width cap": [
+      {
+        "executionId": "c2f04091-a0d8-4d59-9b6a-a9581490df89",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965718674
+      },
+      {
+        "executionId": "c2f04091-a0d8-4d59-9b6a-a9581490df89",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965748107
+      }
+    ],
+    "14. Widen the Puzzled Pixels window": [
+      {
+        "executionId": "c2f04091-a0d8-4d59-9b6a-a9581490df89",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965748160
+      }
+    ],
+    "15.1 Scale the loose pieces to a height budget": [
+      {
+        "executionId": "2b9a2c74-e155-46c1-a45c-b3b3256cb082",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795965944809
+      },
+      {
+        "executionId": "2b9a2c74-e155-46c1-a45c-b3b3256cb082",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966070511
+      }
+    ],
+    "15. Fit all 12 loose pieces in the tray without scrolling": [
+      {
+        "executionId": "2b9a2c74-e155-46c1-a45c-b3b3256cb082",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966070600
+      }
+    ],
+    "16.1 Style the Puzzled Pixels landing panel like the Ghost Busters panel": [
+      {
+        "executionId": "7aa25195-ef01-4ce5-a6c9-3c36afca7314",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966421988
+      },
+      {
+        "executionId": "7aa25195-ef01-4ce5-a6c9-3c36afca7314",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966470986
+      }
+    ],
+    "16.2 Show the rules before the game starts": [
+      {
+        "executionId": "7aa25195-ef01-4ce5-a6c9-3c36afca7314",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966471545
+      },
+      {
+        "executionId": "7aa25195-ef01-4ce5-a6c9-3c36afca7314",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966547822
+      }
+    ],
+    "16. Landing panel palette and rules screen": [
+      {
+        "executionId": "7aa25195-ef01-4ce5-a6c9-3c36afca7314",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966547873
+      }
+    ],
+    "17.1 One click selects a loose piece": [
+      {
+        "executionId": "ed125bfa-c3d4-4987-86e3-21060a7bcb32",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966611732
+      },
+      {
+        "executionId": "ed125bfa-c3d4-4987-86e3-21060a7bcb32",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966679554
+      }
+    ],
+    "17.2 Redesign the win screen": [
+      {
+        "executionId": "ed125bfa-c3d4-4987-86e3-21060a7bcb32",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966679997
+      },
+      {
+        "executionId": "ed125bfa-c3d4-4987-86e3-21060a7bcb32",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966844699
+      }
+    ],
+    "17. Tray selection and win screen polish": [
+      {
+        "executionId": "ed125bfa-c3d4-4987-86e3-21060a7bcb32",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795966844791
+      }
+    ],
+    "18.1 Tone down the win card colours and spacing": [
+      {
+        "executionId": "7b94e09c-f5c1-40a2-8ba9-b59a9ceba0f9",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967127642
+      },
+      {
+        "executionId": "7b94e09c-f5c1-40a2-8ba9-b59a9ceba0f9",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967189575
+      }
+    ],
+    "18. Calm the win card": [
+      {
+        "executionId": "7b94e09c-f5c1-40a2-8ba9-b59a9ceba0f9",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967189668
+      }
+    ],
+    "19.1 Use the floating sign's palette icon in the Puzzled Pixels landing panel": [
+      {
+        "executionId": "c5ee1666-b51c-496e-a601-0ca575cde5ea",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967554718
+      },
+      {
+        "executionId": "c5ee1666-b51c-496e-a601-0ca575cde5ea",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967603245
+      }
+    ],
+    "19. Reuse the palette icon on the landing panel": [
+      {
+        "executionId": "c5ee1666-b51c-496e-a601-0ca575cde5ea",
+        "chatSessionId": "sess_40cc7ea7-0f08-4ec6-a09f-b052d4e193bd",
+        "timestamp": 1795967603330
+      }
+    ]
+  }
+}

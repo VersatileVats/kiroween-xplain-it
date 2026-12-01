@@ -1,0 +1,43 @@
+# xplain it! - local development database (Dev_Tooling only; never uploaded to the host).
+#
+# Local development
+#   1. Start MySQL:        docker compose up -d      (wait until `docker compose ps` shows "healthy")
+#   2. Databases:          xplainit_dev (development) and xplainit_test (tests only)
+#   3. Test suite env vars (the schema and seed are imported into the _test database by the tests):
+#        TEST_DB_DSN="mysql:host=127.0.0.1;port=3306;dbname=xplainit_test;charset=utf8mb4"
+#        TEST_DB_USER="xplainit"
+#        TEST_DB_PASS="xplainit_local"
+#      PowerShell:  $env:TEST_DB_DSN="mysql:host=127.0.0.1;port=3306;dbname=xplainit_test;charset=utf8mb4"
+#                   $env:TEST_DB_USER="xplainit"; $env:TEST_DB_PASS="xplainit_local"
+#   4. App env vars for the dev database:
+#        DB_HOST=127.0.0.1  DB_PORT=3306  DB_NAME=xplainit_dev  DB_USER=xplainit  DB_PASS=xplainit_local
+#   5. Web server:         php -S localhost:8000 -t public router.php
+#   6. Reset databases:    docker compose down -v   (removes the data volume; init script reruns on next up)
+#
+# The credentials below are non-secret local defaults. Do not reuse them anywhere else.
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: xplainit-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_local
+      MYSQL_DATABASE: xplainit_dev
+      MYSQL_USER: xplainit
+      MYSQL_PASSWORD: xplainit_local
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    ports:
+      - "3306:3306"
+    volumes:
+      - xplainit_mysql_data:/var/lib/mysql
+      - ./docker/mysql-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot_local --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+volumes:
+  xplainit_mysql_data:

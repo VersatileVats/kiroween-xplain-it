@@ -1,0 +1,25 @@
+{
+    "name": "xplain-it/xplain-it",
+    "description": "xplain it! community micro-learning app",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "giorgiosironi/eris": "^1.0"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:nodb": "phpunit --exclude-group db,live",
+        "test:live": "phpunit --group live"
+    },
+    "scripts-descriptions": {
+        "test": "Default suite (needs TEST_DB_DSN -> a *_test database; excludes the live group)",
+        "test:nodb": "Tests that need no database (explicit opt-out of the db group)",
+        "test:live": "Optional live Gemini calls (needs GEMINI_API_KEY; no database needed)"
+    }
+}

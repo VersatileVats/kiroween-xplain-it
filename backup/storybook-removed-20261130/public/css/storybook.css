@@ -1,0 +1,556 @@
+/* xplain it! - Hackathon Story Book Mode.
+   A landscape spiral-bound sketchbook on a desk: Board border, wire-o coils and
+   punched holes down the LEFT edge, a visible page-edge stack, a soft drop shadow.
+   Pages turn over the spiral through a Strip rig (nested hinged slices of a Snapshot).
+   Tokens (--paper, --ink, --card, --line, --shadow, --radius, --font-head)
+   come from styles.css. z-index plan: header 20, book 25, toggle 30, drawer 40+.
+   Only transform and opacity change during a turn (written inline by storybook.js);
+   every gradient below is a static background. */
+
+/* ---------- Toggle ---------- */
+.sb-toggle {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  background: var(--card);
+  color: var(--ink);
+  border: var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-family: var(--font-head);
+  cursor: pointer;
+}
+.sb-toggle svg { width: 24px; height: 24px; display: block; }
+.sb-toggle[aria-pressed="true"] { background: var(--amber, #FFBE0B); }
+.sb-toggle:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.sb-toggle[disabled],
+.sb-toggle[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.sb-toggle[hidden] { display: none; }
+
+@media (max-width: 600px) {
+  .sb-toggle {
+    left: max(8px, env(safe-area-inset-left));
+    bottom: max(8px, env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- Page lock and launcher hiding ---------- */
+html.sb-active { overflow: hidden; }
+
+html.sb-active .ghost-sign,
+html.sb-active .pp-sign,
+html.sb-active [data-gb-launch],
+html.sb-active [data-pp-launch] {
+  display: none;
+}
+
+/* ---------- Desk ---------- */
+#sb-root,
+.sb-root {
+  --sb-pitch: 26px;
+  --sb-board: 5px;
+  --sb-pad-top: 14px;
+  --sb-spine: 36px;
+  --sb-dock: 72px;
+  --sb-paper: var(--card, #fbf6e9);
+  --sb-board-color: #c9a46a;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: var(--header-h, 72px);
+  z-index: 25;
+  color: var(--ink);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 40%, rgba(255, 255, 255, .35), rgba(255, 255, 255, 0) 70%),
+    #d9c9a8;
+  transition: opacity .28s ease, transform .28s ease;
+}
+.sb-root.is-entering { opacity: 0; transform: translateY(12px); }
+.sb-root.is-leaving { opacity: 0; transform: translateY(12px); transition-duration: .2s; }
+
+/* The Stage centres the book and keeps margins off the screen edges. */
+.sb-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: stretch center;
+  box-sizing: border-box;
+  padding: clamp(12px, 3vh, 32px) clamp(16px, 5vw, 72px) var(--sb-dock);
+  touch-action: pan-y;
+}
+
+/* ---------- Board ---------- */
+.sb-book {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1400px;
+  min-height: 0;
+  justify-self: center;
+  border: var(--sb-board) solid var(--ink);
+  border-radius: 16px;
+  background: var(--sb-board-color);
+  box-shadow: 0 28px 40px -14px rgba(0, 0, 0, .45), 0 6px 0 rgba(0, 0, 0, .18);
+}
+
+/* Stepped page edges that stick out to the right and below the pages. */
+.sb-stack-edge {
+  position: absolute;
+  top: calc(var(--sb-pad-top) + 4px);
+  bottom: -1px;
+  left: var(--sb-spine);
+  right: 4px;
+  pointer-events: none;
+  z-index: 0;
+  border: 2px solid var(--ink);
+  border-radius: 6px 14px 14px 6px;
+  background: var(--sb-paper);
+  box-shadow:
+    3px 3px 0 -1px #efe8d5, 3px 3px 0 1px var(--ink),
+    6px 6px 0 -1px #efe8d5, 6px 6px 0 1px var(--ink);
+}
+.sb-stack-edge[data-layers="1"] { box-shadow: 3px 3px 0 -1px #efe8d5, 3px 3px 0 1px var(--ink); }
+.sb-stack-edge[data-layers="2"] {
+  box-shadow:
+    3px 3px 0 -1px #efe8d5, 3px 3px 0 1px var(--ink),
+    6px 6px 0 -1px #efe8d5, 6px 6px 0 1px var(--ink);
+}
+.sb-stack-edge[data-layers="3"] {
+  box-shadow:
+    3px 3px 0 -1px #efe8d5, 3px 3px 0 1px var(--ink),
+    6px 6px 0 -1px #efe8d5, 6px 6px 0 1px var(--ink),
+    9px 9px 0 -1px #efe8d5, 9px 9px 0 1px var(--ink);
+}
+.sb-stack-edge[data-layers="4"] {
+  box-shadow:
+    3px 3px 0 -1px #efe8d5, 3px 3px 0 1px var(--ink),
+    6px 6px 0 -1px #efe8d5, 6px 6px 0 1px var(--ink),
+    9px 9px 0 -1px #efe8d5, 9px 9px 0 1px var(--ink),
+    12px 12px 0 -1px #efe8d5, 12px 12px 0 1px var(--ink);
+}
+
+/* ---------- Page area and pages ---------- */
+.sb-pages {
+  position: absolute;
+  top: var(--sb-pad-top);
+  bottom: 12px;
+  right: 14px;
+  left: var(--sb-spine);
+  z-index: 1;
+  perspective: 3000px;
+  perspective-origin: 0% 50%;
+}
+
+.sb-page {
+  position: absolute;
+  inset: 0;
+  background: transparent;
+}
+.sb-page:not(.is-current) { pointer-events: none; }
+.sb-page:not(.is-current):not(.is-under):not(.is-turning) { visibility: hidden; }
+
+.sb-page-front {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--sb-paper);
+  border: 2px solid var(--ink);
+  border-radius: 6px 14px 14px 6px;
+  box-shadow: inset -6px 0 10px -8px rgba(80, 60, 20, .35), inset 0 -6px 10px -8px rgba(80, 60, 20, .25);
+}
+/* Punched holes, on the same pitch as the coils. */
+.sb-page-front::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 100%;
+  height: round(down, 100%, var(--sb-pitch));
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle at 14px 13px, #2b2b2b 0 4.5px, rgba(0, 0, 0, .25) 5px, transparent 6px) 0 0 / 36px var(--sb-pitch) repeat-y;
+}
+
+.sb-page-scroll {
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  box-sizing: border-box;
+  padding: 24px clamp(20px, 4vw, 48px) 24px 52px;
+}
+
+/* ---------- Spiral binding (coils above pages and the Turner) ---------- */
+.sb-spiral {
+  position: absolute;
+  /* Starts at the page's padding box (pad-top + 2 px border) and holds whole coils only. */
+  top: calc(var(--sb-pad-top) + 2px);
+  left: calc(var(--sb-spine) - 22px);
+  width: 44px;
+  height: calc(100% - 30px);
+  height: round(down, calc(100% - 30px), var(--sb-pitch));
+  z-index: 4;
+  pointer-events: none;
+  overflow: visible;
+}
+
+/* ---------- Strip rig (turning page) ---------- */
+.sb-turner {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+.sb-seg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+}
+.sb-seg-front,
+.sb-seg-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+  contain: layout paint style;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.sb-seg-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+.sb-seg-back {
+  transform: rotateY(180deg);
+  transform-origin: 50% 50%;
+  background-color: #f1ead6;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(60, 90, 140, .16) 0 1px, transparent 1px var(--sb-pitch)),
+    repeating-linear-gradient(90deg, rgba(60, 90, 140, .06) 0 1px, transparent 1px 26px);
+}
+.sb-seg-light {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.sb-seg-light.sb-hi { background: #fff; }
+.sb-seg-light.sb-lo { background: #000; }
+/* Edge ramps: opacity-only partners of the flat overlays that hide facet steps. */
+.sb-seg-light.sb-lo.sb-gr { background: linear-gradient(90deg, rgba(0, 0, 0, 0), #000); }
+.sb-seg-light.sb-lo.sb-gl { background: linear-gradient(270deg, rgba(0, 0, 0, 0), #000); }
+.sb-seg-light.sb-hi.sb-gr { background: linear-gradient(90deg, rgba(255, 255, 255, 0), #fff); }
+.sb-seg-light.sb-hi.sb-gl { background: linear-gradient(270deg, rgba(255, 255, 255, 0), #fff); }
+
+/* Cast shadow on the page beneath, anchored at the spine. */
+.sb-under-shadow {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  transform-origin: left center;
+  border-radius: 6px 14px 14px 6px;
+  will-change: transform, opacity;
+  background:
+    linear-gradient(90deg, rgba(20, 20, 20, .38) 0%, rgba(20, 20, 20, .16) 35%, rgba(20, 20, 20, 0) 75%),
+    radial-gradient(ellipse at 20% 50%, rgba(20, 20, 20, .22), rgba(20, 20, 20, 0) 70%);
+}
+
+/* ---------- Landing content inside a page ---------- */
+.sb-content .landing-hero { min-height: 0; }
+.sb-content .landing-section { margin-bottom: 0; }
+.sb-content.landing,
+.sb-content .landing { max-width: none; padding: 0; }
+.landing.sb-content { max-width: none; padding: 0; }
+
+/* ---------- Cover ---------- */
+.sb-cover .sb-page-front,
+.sb-cover.sb-page-front { background: var(--paper); }
+.sb-cover .sb-page-scroll {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+.sb-cover h1,
+.sb-cover-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0;
+}
+.sb-cover h1:focus { outline: none; }
+.sb-cover .app-loader-logo { width: min(520px, 100%); }
+.sb-wordmark-text {
+  font-family: var(--font-head);
+  font-size: clamp(2.4rem, 8vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ink);
+}
+.sb-kiro-sticker {
+  display: none;
+  position: absolute;
+  right: 20px;
+  bottom: 16px;
+  margin: 0;
+  padding: 4px 10px;
+  background: var(--amber, #FFBE0B);
+  color: var(--ink);
+  border: var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm, 2px 2px 0 var(--ink));
+  font-family: var(--font-head);
+  font-size: .8rem;
+  font-weight: 700;
+  transform: rotate(-6deg);
+}
+@media (min-height: 560px) {
+  .sb-kiro-sticker { display: inline-block; }
+}
+
+/* ---------- Round arrows ---------- */
+.sb-arrow,
+.sb-pill button,
+.sb-toc button {
+  box-sizing: border-box;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--ink);
+  font-family: var(--font-head);
+  font-size: .95rem;
+  cursor: pointer;
+}
+.sb-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 6;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm, 2px 2px 0 var(--ink));
+  transform: translateY(-50%);
+}
+.sb-arrow svg { width: 22px; height: 22px; display: block; }
+.sb-prev { left: 12px; }
+.sb-next { right: 12px; }
+.sb-arrow[disabled],
+.sb-arrow[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+
+/* ---------- Control pill ---------- */
+.sb-pill {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  max-height: 56px;
+  box-sizing: border-box;
+  background: var(--card);
+  border: var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm, 2px 2px 0 var(--ink));
+  transform: translateX(-50%);
+  overflow: hidden;
+}
+.sb-pill > * + * { border-left: 1px solid var(--ink); }
+.sb-pill button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  height: 100%;
+  padding: 0 14px;
+  background: var(--card);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.sb-pill button svg { width: 18px; height: 18px; flex: none; display: block; }
+.sb-counter {
+  min-width: 56px;
+  padding: 0 12px;
+  text-align: center;
+  font-family: var(--font-head);
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.sb-sound { white-space: nowrap; }
+.sb-sound::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: #7ae582;
+  border: 1px solid var(--ink);
+}
+.sb-sound[data-state="on"] { background: var(--card); }
+.sb-sound[data-state="off"] { background: #d9d9d9; color: var(--ink); }
+.sb-sound[data-state="off"]::before { background: #9a9a9a; }
+.sb-sound[data-state="off"] svg { opacity: .9; }
+.sb-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.sb-arrow:focus-visible,
+.sb-pill button:focus-visible,
+.sb-toc button:focus-visible,
+.sb-page-scroll :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.sb-pill button:focus-visible { outline-offset: -4px; }
+
+/* ---------- Live region (visually hidden) ---------- */
+.sb-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Table of contents (card dialog over a dimmed desk) ---------- */
+.sb-toc {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(20, 20, 20, .55);
+}
+.sb-toc[hidden] { display: none; }
+.sb-toc-panel {
+  width: min(480px, 100%);
+  max-height: 100%;
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 16px;
+  background: var(--card);
+  border: var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sb-toc h2 { font-family: var(--font-head); margin: 0 0 12px; font-size: 1.3rem; }
+.sb-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sb-toc button {
+  padding: 4px 12px;
+  background: var(--card);
+  border: var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm, 2px 2px 0 var(--ink));
+}
+.sb-toc li button { width: 100%; text-align: left; }
+.sb-toc-close { margin-top: 12px; }
+.sb-toc li button[aria-current="page"] { background: var(--amber, #FFBE0B); font-weight: 700; }
+
+/* ---------- Below 900px: arrows move to the dock row ---------- */
+@media (max-width: 899px) {
+  .sb-arrow { top: auto; bottom: 14px; transform: none; }
+  .sb-prev { left: 68px; }
+  .sb-next { right: 8px; }
+  .sb-pill { left: 118px; right: 60px; transform: none; justify-content: center; }
+}
+/* Below 640px the pill sits between the arrows and clears the toggle. */
+@media (max-width: 639px) {
+  .sb-pill { left: 118px; right: 60px; }
+  .sb-pill button { padding: 0 8px; gap: 4px; white-space: nowrap; }
+  .sb-counter { min-width: 0; padding: 0 6px; font-size: .8rem; }
+}
+@media (min-width: 640px) and (max-width: 899px) {
+  .sb-pill { left: 50%; right: auto; transform: translateX(-50%); }
+}
+@media (max-width: 479px) {
+  .sb-contents-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+/* 380px and below: the dock wraps to two rows. */
+@media (max-width: 380px) {
+  .sb-root { --sb-dock: 108px; }
+  .sb-pill {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    height: auto;
+    max-height: none;
+    min-height: 48px;
+    flex-wrap: wrap;
+    border-radius: 24px;
+  }
+  .sb-prev { left: 68px; bottom: 64px; }
+  .sb-next { right: 8px; bottom: 64px; }
+}
+@media (max-width: 768px) {
+  .sb-page-scroll { padding-left: 46px; padding-right: 14px; }
+  .sb-arrow,
+  .sb-pill button,
+  .sb-toc button,
+  .sb-toggle { min-width: 44px; min-height: 44px; }
+}
+
+/* ---------- Reduced motion: no turn motion, short fades only ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .sb-root,
+  .sb-root.is-leaving,
+  .sb-toggle,
+  .sb-page,
+  .sb-page-front,
+  .sb-under-shadow,
+  .sb-arrow,
+  .sb-pill,
+  .sb-toc {
+    transition: none;
+    animation: none;
+  }
+  .sb-root.is-entering,
+  .sb-root.is-leaving { transform: none; }
+  .sb-turner,
+  .sb-under-shadow { display: none; }
+}

@@ -1,0 +1,66 @@
+# Event page: https://kiroween.devpost.com
+# Timeline: 30 Oct to 05 Dec
+# Judging: 17 Dec to 30 Jan
+# Results: 03 Feb
+
+# 04 Categories: 
+    Resurrection: Bring your favorite dead technology back to life. 
+                  Reimagine obsolete tech with today’s innovations or 
+                  solving tomorrow’s problems.
+    Frankenstein: Stitch together a chimera of technologies into one app. 
+                  Bring together seemingly incompatible elements to build 
+                  something unexpectedly powerful.
+    Skeleton Crew: Build a skeleton code template lean enough to be clear 
+                   but flexible enough to support various use cases. Show 
+                   us its versatility with two distinct applications from 
+                   your foundation.
+    Costume Contest: Build any app but show us a haunting user interface 
+                    that’s polished and unforgettable. Bring in spooky design elements that enhance your app’s function.
+
+# Prizes:
+    - $30k: Overall winner
+    - $20k: 2nd
+    - $10k: 3rd
+    - 4*$5k: Best category projects
+    
+    - $1k: Best demo
+    - $1k: Best Kiro crew app
+    - $10k: Best startup project
+    - $2k credits: Bonus blog prizes
+    - 4*1.5k: Best student project in each category
+    - $2k: Best app for Kiroween past (participated in 2025)
+    - Social Blitz: 3 months of Kiro Pro+ subscription to 5 winners
+
+Steps to deploy on Hostinger:
+    Run `php scripts/make-bundle.php` from project folder, which will create the dist folder
+
+In xplain it!, those three labels are your explainer lenses (the style/depth of an explanation):
+
+a. ELI12: Plain, simple language anyone can follow—like explaining machine learning as showing a computer thousands of cat photos instead of writing rules.
+b. Visual Analogy: Explains the concept through a memorable real-world metaphor—like comparing an API to a restaurant waiter or a leaf to a solar-powered kitchen.
+c. Technical Deep-Dive: Keeps the real terminology, mechanics, and trade-offs for learners who want the under-the-hood details (like B-trees or HTTP cache headers).
+
+
+02-explainer-generator — Generate & Approve (v1)
+    When a search doesn't return a good match, the user picks a lens (Visual Analogy, ELI12, or Technical Deep-Dive) 
+    and spends credits to generate a new v1 explainer.
+    Uses gemini-3.5-flash-lite for the script/metadata and gemini-3.8-flash-lite-tts for narration audio (saved under public/uploads/).
+    Includes a preview & approval gate before publishing  to the catalog, with atomic credit deduction in the ledger.
+    
+03-explain-it-back-grader — "Explain It Back" Credit Loop
+    Optional active-recall check on any explainer where the viewer explains the concept in their 
+    own words without peeking.
+    gemini-3.5-flash-lite grades accuracy and flags unexplained jargon using a 
+    structured JSON schema.
+    Passing awards credits atomically into the user's wallet and credit_ledger.
+    
+04-collab-versioning — 50:50 Collaborative Versioning (v1 → v2)
+    Lets a collaborator  (tested easily with your Demo Collaborator switcher) request an expansion or correction on an existing 
+    explainer by locking 50% of the generation cost in escrow.
+    Once accepted and approved, v2 publishes while v1 stays viewable in the version selector, and escrow settles cleanly in a DB transaction.
+    
+05-ghost-side-quest — Ghost Side Quest
+    A ghost-themed mini-game dynamically powered by concepts already in your catalog.
+    Tracks scores and awards bonus credits in a DB transaction when players hit the passing/top-performer threshold.   
+    
+Final Polish & ShipPolish the UI, verify all flows end-to-end on Hostinger Shared PHP + MySQL, and run your manual kiro_ai_logs.md hook to capture your final session notes.
