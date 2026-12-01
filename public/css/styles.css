@@ -3513,3 +3513,59 @@ html.theme-switching *::after {
 .landing-kiro-tags { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 12px; }
 .landing-kiro .landing-kiro-tags p.landing-kiro-tag { margin: 0; }
 .landing-kiro-tag-credits { background: var(--coral); }
+
+/* ---------- Mobile polish (phones and small tablets) ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { max-width: 100%; overflow-x: clip; }
+img, video, canvas { max-width: 100%; }
+
+@media (max-width: 560px) {
+  /* Compact sticky header: brand and account controls share one row, nav sits below. */
+  .site-header {
+    gap: 6px 8px;
+    padding: 8px max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left));
+  }
+  .brand-word { font-size: 1.15rem; padding: 4px 9px 5px; box-shadow: var(--shadow-sm); }
+  #auth-bar { flex: 1 1 0; min-width: 0; justify-content: flex-end; gap: 6px; }
+  .auth-btn { padding: 5px 11px; font-size: 0.8rem; }
+  .auth-pill, .credit-pill { padding: 5px 10px; font-size: 0.78rem; gap: 4px; }
+  .auth-pill .coin, .credit-pill .coin { width: 18px; height: 18px; }
+  .auth-username { display: none; }
+  .site-nav { gap: 6px; }
+  .nav-link { padding: 4px 12px; font-size: 0.9rem; }
+
+  /* Keep the last content clear of the floating corner buttons. */
+  .container { padding-bottom: 104px; }
+
+  /* Inputs at 16px stop iOS Safari from zooming the page on focus. */
+  input:not([type="checkbox"]):not([type="radio"]):not(.search-input):not(.auth-code-input),
+  select, textarea { font-size: 16px; }
+
+  /* Mobile browser toolbars change the viewport height; dvh tracks the visible area. */
+  .modal-dialog { max-height: calc(100dvh - 16px); }
+  .auth-dialog { max-height: calc(100dvh - 24px); overflow-y: auto; }
+  .drawer { padding: 18px 16px; padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+
+  /* Comfortable tap targets on dialog and modal buttons. */
+  .modal-close, .drawer-close { min-width: 40px; min-height: 40px; }
+  .auth-dialog button[type="submit"] { min-height: 44px; }
+}
+
+/* The decorative paint-drip bubble covers page text on phones. */
+@media (max-width: 480px) {
+  .pd-bubble { display: none; }
+}
+
+/* Very narrow phones: let the account row wrap instead of overflowing. */
+@media (max-width: 360px) {
+  #auth-bar { flex-basis: 100%; justify-content: flex-start; }
+}
+
+/* Leaderboard table on phones: tighter cells, dates on one line, scroll sideways only if still too wide. */
+@media (max-width: 560px) {
+  .lb-th { padding: 6px 6px; font-size: 0.68rem; }
+  .lb-cell { padding: 6px; font-size: 0.85rem; }
+  .lb-cell-date { white-space: nowrap; font-size: 0.78rem; }
+  .lb-cell-username { overflow-wrap: anywhere; min-width: 5ch; }
+  .lb-table-wrap { -webkit-overflow-scrolling: touch; }
+}

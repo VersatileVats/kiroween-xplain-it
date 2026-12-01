@@ -42,7 +42,11 @@
 
   var shortFmt = null;
   var fullFmt = null;
+  var compactFmt = null;
   var zoneName = '';
+  try {
+    compactFmt = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  } catch (e) { compactFmt = null; }
   try {
     shortFmt = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' });
   } catch (e) { shortFmt = null; }
@@ -76,7 +80,12 @@
         if (zoneName) title += ' (' + zoneName + ')';
       } catch (e) { title = ''; }
     }
-    var res = { text: shortFmt.format(d) };
+    var text = shortFmt.format(d);
+    // Phones: drop the year so the When column stays on one short line (full date stays in the tooltip).
+    if (compactFmt && window.matchMedia && window.matchMedia('(max-width: 560px)').matches) {
+      try { text = compactFmt.format(d); } catch (e) { /* keep the medium format */ }
+    }
+    var res = { text: text };
     if (title) res.title = title;
     return res;
   }

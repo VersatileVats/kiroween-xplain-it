@@ -6,6 +6,8 @@ This repository holds the first slice (spec `01-catalog-and-search`): the explai
 
 Deploying to Hostinger: see [DEPLOY.md](DEPLOY.md). To see how it was built with Kiro, read the [specs](.kiro/specs/), the [steering rules](.kiro/steering/) and the [AI build log](kiro_ai_logs.md).
 
+<br>
+
 ## Structure
 
 | Path | Contents |
@@ -22,6 +24,8 @@ Deploying to Hostinger: see [DEPLOY.md](DEPLOY.md). To see how it was built with
 | [`.kiro/`](.kiro/) | [Steering rules](.kiro/steering/) and [specs](.kiro/specs/) |
 | [`kiro_ai_logs.md`](kiro_ai_logs.md) | Plain-language diary of how Kiro built the project |
 
+<br>
+
 ## Local setup
 
 Local testing used PHP 8.1+ (with `pdo_mysql`, `curl`, `json` and `mbstring`), Composer and Docker for MySQL.
@@ -31,6 +35,8 @@ Local testing used PHP 8.1+ (with `pdo_mysql`, `curl`, `json` and `mbstring`), C
 3. Set the `DB_*` variables, and optionally `GEMINI_API_KEY`, as listed in [`.env.example`](.env.example). Then run `php -S localhost:8000 -t public router.php` and open http://localhost:8000/.
 
 For a live server, see [DEPLOY.md](DEPLOY.md). To run the tests, see [Tests](#tests).
+
+<br>
 
 ## Configuration
 
@@ -63,6 +69,16 @@ Resolution order for each key; the first source that defines it wins:
 2. `config.local.php` or `.env` in the Private_Root (one level above the web root)
 3. `config.local.php` inside `api/` (fallback)
 
+<br>
+
+## How a single Kiro hook turned into another spec 
+
+At the start of the project we set up a manual (user-triggered) Kiro agent hook, [`.kiro/hooks/log-session.kiro.hook`](.kiro/hooks/log-session.kiro.hook), for AI logging. When triggered, it asked the agent to append a plain-language progress entry to [`kiro_ai_logs.md`](kiro_ai_logs.md).
+
+It did not work well for us. Triggering the hook by hand opened a new chat session with no memory of the earlier work, which we did not want. We discontinued it (the file is kept for reference and is set to `"enabled": false`) and moved the same instructions into a manual steering file, [`.kiro/steering/log-session.md`](.kiro/steering/log-session.md). We now call it with a slash command from any chat, so the log entry is written in the session we are already working in. Every entry so far is in [`kiro_ai_logs.md`](kiro_ai_logs.md).
+
+<br>
+
 ## Search
 
 Search is SQL first. A direct MySQL match over title, tags, and summary always runs and makes no Gemini call. Only when it returns zero matches does the app embed the short query and rank published explainers by cosine similarity against the stored embeddings, keeping hits at or above `SEARCH_SIMILARITY_THRESHOLD`. If the embedding call fails, search returns the empty SQL result.
@@ -80,6 +96,8 @@ php scripts/backfill-embeddings.php [--force] [--limit=N] [--pause-ms=N]
 | `--pause-ms=N` | Delay between Gemini calls (default 300, max 60000). |
 
 It needs `GEMINI_API_KEY` and the `DB_*` settings, and prints processed, failed, and skipped counts.
+
+<br>
 
 ## Videos
 
@@ -117,6 +135,8 @@ Example scene object:
 }
 ```
 
+<br>
+
 ## Scene image troubleshooting
 
 **Log file.** Scene image steps and failures are written as one JSON line each to `logs/log.txt` in the project root (the folder that contains `api/`; on Hostinger that is `public_html/logs/log.txt`). Set `APP_LOG_ENABLED=false` to turn it off, or `APP_LOG_PATH` to move the file. When the file passes about 1 MB it is renamed to `logs/log.1.txt` (replacing the previous one) and a new `log.txt` starts. `logs/.htaccess` denies all web access, so the log cannot be opened by URL. Read it in the Hostinger File Manager (hPanel > Files > File Manager). Log writes never break a request. The log never contains API keys, passwords, emails, cookies, session ids or tokens (these are replaced by `[redacted]`), image bytes (only their size), or more than 80 characters of a prompt. Long strings and large arrays are truncated.
@@ -132,11 +152,14 @@ Example scene object:
 
 Resetting the cap allows new paid Gemini calls for that draft, so check the log first to see why the earlier calls failed.
 
+<br>
 
 ## Database setup
 
 - Fresh install: `sql/schema.sql`, then `sql/seed.sql`.
 - Existing install: `sql/migrations/001_video_search_and_studio.sql`, then `sql/migrations/002_email_verification.sql`, then `sql/migrations/003_collab_and_activity.sql`, then `sql/migrations/004_thumbnail_scene_index.sql`, then `sql/seed.sql`. Fresh installs do not need the migrations.
+
+<br>
 
 ## Collaboration and activity
 
@@ -149,6 +172,8 @@ Set `APP_BASE_URL` (public site address, no trailing slash) so collab emails can
 - **Activity panel:** `GET api/collabs.php?action=activity` returns the member's own history from `xit_activity_log` (generations, collab requests sent and received, responses, freezes, releases, settlements).
 
 Frozen credits are held outside `balance`, so `balance` still equals the sum of the member's ledger rows. Spec: [`03-collab-and-activity`](.kiro/specs/03-collab-and-activity/). Code: [`api/collabs.php`](api/collabs.php) and [`api/lib/collab_service.php`](api/lib/collab_service.php).
+
+<br>
 
 ## Ghost Busters
 
@@ -177,6 +202,8 @@ How a run starts and plays (frontend only):
 - **Waves:** clearing all ghosts brings the next wave instantly. There is no maximum score (no 250 cap). The server checks a human-speed limit (about 3 busts per second) instead of the wave timetable. It is click-through except for the Stop & Save button.
 
 Guests can play. Their runs are not saved or rewarded, and only a local best is kept. Animations respect `prefers-reduced-motion`.
+
+<br>
 
 ## Tests
 
@@ -210,9 +237,13 @@ Rules:
 - Database tests fail, not skip, when `TEST_DB_DSN` is missing or the database is unreachable. The message names the missing setting. Use `composer test:nodb` to opt out explicitly.
 - Outside the live group, `GEMINI_API_KEY` and local config files are ignored and Gemini calls use stubbed transports, so the default run makes no network calls.
 
+<br>
+
 ## Accounts
 
 Sign up with an email (unique, stored lowercase, never returned by the API), a username (3 to 30 letters, digits or underscores, unique ignoring case) and a password (8 to 72 bytes). Sign in with either the email or the username plus the password. Sign-up emails a 6-digit code; confirming it creates the wallet and the one-time 100-credit `welcome_grant` ledger entry in one transaction and signs the user in. "Forgot password?" emails a reset code. Email needs `MAIL_FROM` (a mailbox on your domain); set `MAIL_TRANSPORT=file` locally to write emails to `logs/mail/` instead. Guests can browse and search; wallet endpoints need a logged-in session. Spec: [`user-onboarding-and-login`](.kiro/specs/user-onboarding-and-login/).
+
+<br>
 
 ## API
 
@@ -231,11 +262,7 @@ All endpoints return `{ "ok": true, "data": ... }` or `{ "ok": false, "error": "
 | `/api/credits.php?action=logout` | POST | Ends the session. |
 | `/api/health.php[?probe=gemini]` | GET | Deployment diagnostics. Returns 404 unless `HEALTH_ENABLED` is true. Disable or delete it after verifying a deployment. |
 
-## Discontinued Manual Kiro Agent Hook
-
-At the start of the project we set up a manual (user-triggered) Kiro agent hook, [`.kiro/hooks/log-session.kiro.hook`](.kiro/hooks/log-session.kiro.hook), for AI logging. When triggered, it asked the agent to append a plain-language progress entry to [`kiro_ai_logs.md`](kiro_ai_logs.md).
-
-It did not work well for us. Triggering the hook by hand opened a new chat session with no memory of the earlier work, which we did not want. We discontinued it (the file is kept for reference and is set to `"enabled": false`) and moved the same instructions into a manual steering file, [`.kiro/steering/log-session.md`](.kiro/steering/log-session.md). We now call it with a slash command from any chat, so the log entry is written in the session we are already working in. Every entry so far is in [`kiro_ai_logs.md`](kiro_ai_logs.md).
+<br>
 
 ## Security notes
 
