@@ -3569,3 +3569,43 @@ img, video, canvas { max-width: 100%; }
   .lb-cell-username { overflow-wrap: anywhere; min-width: 5ch; }
   .lb-table-wrap { -webkit-overflow-scrolling: touch; }
 }
+
+/* Ghost Busters HUD: stat boxes use the card surface, so their text must follow the theme ink
+   (the HUD itself sets dark text for the amber panel, which was unreadable on the dark card). */
+.gb-stat { color: var(--ink); }
+.gb-stat-value { white-space: nowrap; }
+.gb-hud .gb-stop { white-space: nowrap; }
+
+/* Phones: the HUD becomes a compact full-width strip under the header instead of a tall side panel. */
+@media (max-width: 600px) {
+  .gb-hud {
+    top: calc(var(--header-h, 56px) + 6px);
+    left: max(8px, env(safe-area-inset-left));
+    right: max(8px, env(safe-area-inset-right));
+    width: auto;
+    max-height: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 6px;
+    padding: 6px;
+  }
+  .gb-stat { flex-direction: column; align-items: flex-start; gap: 0; padding: 3px 8px; min-width: 0; }
+  .gb-stat-label { font-size: 0.62rem; line-height: 1.2; }
+  .gb-stat-value { font-size: 1rem; line-height: 1.2; min-width: 0; text-align: left; }
+  .gb-meter { grid-column: 1 / span 2; margin-top: 0; justify-content: center; gap: 3px; }
+  .gb-meter-text { font-size: 0.7rem; -webkit-line-clamp: 1; line-clamp: 1; }
+  .gb-meter-track { height: 10px; }
+  .gb-hud .gb-stop { grid-column: 3; min-height: 36px; font-size: 0.8rem; padding: 4px 6px; line-height: 1.1; white-space: normal; }
+  /* The notice drops below the strip, full width. */
+  .gb-notice {
+    top: calc(var(--header-h, 56px) + 6px + 108px);
+    left: max(8px, env(safe-area-inset-left));
+    right: max(8px, env(safe-area-inset-right));
+    width: auto;
+    max-width: none;
+  }
+}
+
+/* "(N frozen)" inside the lime credit pill: the pill keeps dark text in both themes, so the label must too. */
+.auth-pill .balance-frozen, .credit-pill .balance-frozen { color: var(--on-accent); font-weight: 700; opacity: 0.8; }
