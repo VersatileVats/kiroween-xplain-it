@@ -90,24 +90,9 @@ We also kept a progress diary, `kiro_ai_logs.md`, written by a manual steering f
 <br>
 ## Meet the Ghost, the Palette and Two Little Games
 
-Two small icons float in the bottom-right corner of every page, and they are worth a look. The palette on the lower one drips four drops of paint, one after another, onto the little ghost above it. The ghost starts out white and gets painted from the head down, 25%, 50%, 75% and finally 100%, and its face gets sadder with every coat. When it is fully painted, it shakes, fades back to white and the next color begins: red, purple, green, blue, then red again. Now and then the ghost pulls out a striped umbrella and blocks a drop, then laughs about it.
+Two small icons float in the bottom-right corner of every page. The palette drips four drops of paint onto the little ghost, which turns from white to fully painted and gets sadder with each coat. Then it shakes, fades back to white and starts again with a new color. Now and then it blocks a drop with a striped umbrella and laughs. It talks too, with lines like "Stop gazing, go read the explainers!" when it is happy and "I hate colors!" when it is covered in paint. Read them.
 
-The ghost also talks, and you should read what it says. When it is white and happy, you get lines like:
-
-- "Click me to play Ghost Busters!"
-- "I love my ghostly white color!"
-- "Stop gazing, go read the explainers!"
-- "Search first. It's free!"
-
-When the paint has won, it sulks:
-
-- "I hate colors!"
-- "Someone fix the palette, please!"
-- "Watch an explainer while I dry."
-- "Bust me out of this paint!"
-- "Pixels did this. Not cool."
-
-These two icons are also buttons. The **ghost** opens **Ghost Busters**, and the **palette** opens **Puzzled Pixels**. Both are optional side quests that let members earn a few extra credits. Guests can play both, but only logged-in members earn credits.
+These two icons are also buttons. The **ghost** opens **Ghost Busters** and the **palette** opens **Puzzled Pixels**. Both are optional side quests that let members earn a few extra credits. Guests can play both, but only logged-in members earn credits.
 
 ### Ghost Busters (click the ghost)
 
@@ -129,7 +114,7 @@ Neither game calls Gemini, so they cost nothing to run. They also give a reason 
 ## What's Next
 
 - Add a scheduled daily reward for the top contributor, and a scheduler to expire overdue collaboration requests.
-- Define the pricing and credit-purchase model after the hackathon. Credits cannot be bought during the hackathon and are earned through contribution and games.
+- Define the pricing and credit-purchase model after the hackathon. Credits cannot be bought during the hackathon; they're earned through contributions and games.
 
 <hr>
 <br>

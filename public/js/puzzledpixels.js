@@ -108,7 +108,11 @@
     stats.appendChild(s.stepsEl);
     header.appendChild(stats);
     var controls = el('div', 'pp-controls');
-    controls.appendChild(button('Close', 'pp-btn-close', function () { closeGame(); }));
+    // During a round, Close asks the same question as the old Give up button.
+    controls.appendChild(button('Close', 'pp-btn-close', function () {
+      var cur = state;
+      if (cur && cur.round && !cur.round.won) giveUp(cur); else closeGame();
+    }));
     header.appendChild(controls);
     panel.appendChild(header);
 
@@ -132,9 +136,24 @@
     document.documentElement.classList.add('pp-open');
 
     s.keyHandler = function (ev) {
+      if (s.confirmEl) {
+        // The Give up dialog owns the keyboard while it is open.
+        if (ev.key === 'Escape') { ev.preventDefault(); ev.stopPropagation(); dismissGiveUp(s); }
+        else if (ev.key === 'Tab') {
+          var btns = s.confirmEl.querySelectorAll('button');
+          var firstB = btns[0];
+          var lastB = btns[btns.length - 1];
+          var act = document.activeElement;
+          if (!s.confirmEl.contains(act)) { ev.preventDefault(); firstB.focus(); }
+          else if (ev.shiftKey && act === firstB) { ev.preventDefault(); lastB.focus(); }
+          else if (!ev.shiftKey && act === lastB) { ev.preventDefault(); firstB.focus(); }
+        }
+        return;
+      }
       if (ev.key === 'Escape') {
         ev.preventDefault();
         if (s.round && s.round.previewOpen) { setPreviewOpen(s.round, false); return; }
+        if (s.round && !s.round.won) { giveUp(s); return; }
         closeGame();
         return;
       }
@@ -367,7 +386,6 @@
     bar.appendChild(round.rotateBackBtn);
     bar.appendChild(round.rotateBtn);
     bar.appendChild(button('Shuffle again', '', function () { shuffleAgain(s); }));
-    bar.appendChild(button('Give up', '', function () { giveUp(s); }));
     bar.appendChild(round.hintEl);
     round.barEl = bar;
     side.appendChild(bar);
@@ -1159,10 +1177,47 @@
     announce(s, 'Unplaced pieces shuffled.');
   }
 
-  /** Close the Round after the player confirms, telling the server first (errors ignored). */
+  /** Remove the Give up dialog and give focus back to the game. */
+  function dismissGiveUp(s) {
+    if (!s.confirmEl) return;
+    if (s.confirmEl.parentNode) s.confirmEl.parentNode.removeChild(s.confirmEl);
+    s.confirmEl = null;
+    var back = s.confirmReturn;
+    s.confirmReturn = null;
+    if (back && back.focus && document.contains(back)) back.focus();
+    else if (s.panel) s.panel.focus();
+  }
+
+  /** Ask in-site whether to give up. Nothing is sent until the player confirms. */
   function giveUp(s) {
-    if (!s.round || s.round.won) return;
-    if (typeof window.confirm === 'function' && !window.confirm('Give up this puzzle?')) return;
+    if (!s.round || s.round.won || s.confirmEl) return;
+    s.confirmReturn = document.activeElement;
+    var win = el('div', 'pp-win pp-confirm');
+    var card = el('div', 'pp-win-card pp-confirm-card');
+    card.setAttribute('role', 'alertdialog');
+    card.setAttribute('aria-modal', 'true');
+    card.setAttribute('aria-labelledby', 'pp-confirm-title');
+    card.setAttribute('aria-describedby', 'pp-confirm-text');
+    var title = el('h3', 'pp-win-title', 'Leave this puzzle?');
+    title.id = 'pp-confirm-title';
+    var text = el('p', 'pp-win-note', 'The round ends with no score and no credits.');
+    text.id = 'pp-confirm-text';
+    var row = el('div', 'pp-controls pp-win-actions');
+    var keep = button('Keep playing', 'pp-btn-primary', function () { dismissGiveUp(s); });
+    row.appendChild(keep);
+    row.appendChild(button('Leave', 'pp-btn-close', function () { confirmGiveUp(s); }));
+    card.appendChild(title);
+    card.appendChild(text);
+    card.appendChild(row);
+    win.appendChild(card);
+    s.content.appendChild(win);
+    s.confirmEl = win;
+    keep.focus();
+  }
+
+  /** Close the Round, telling the server first (errors ignored). */
+  function confirmGiveUp(s) {
+    if (!s.round || s.round.won) { dismissGiveUp(s); return; }
     try {
       var p = window.Api.post('ghost-quest', { action: 'puzzle_abandon' }, { round_id: s.round.id });
       if (p && typeof p.then === 'function') p.then(function () {}, function () {});
@@ -1326,7 +1381,7 @@
       'Turn buttons rotate a selected piece 90 degrees.',
       'The reference image is always visible.',
       'Shuffle again only reorders the pieces.',
-      'Give up ends the round with no score.'
+      'Close ends the round with no score.'
     ]));
     grid.appendChild(card('pp-rules-score', 'Score', [
       'Starts at ' + RULES.base + '.',

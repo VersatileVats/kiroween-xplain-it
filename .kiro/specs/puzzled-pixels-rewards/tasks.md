@@ -263,6 +263,10 @@ This plan adds server-verified scoring and credit rewards to Puzzled Pixels. It 
   - [x] 19.1 Use the floating sign's palette icon in the Puzzled Pixels landing panel
     - In `public/index.html`, replace the puzzle-piece SVG in the `#puzzled-pixels` landing panel with the same palette icon used by the floating `#pp-sign` button (same paths, colours and viewBox), keeping it `aria-hidden` and `focusable="false"`. Adjust the `.pp-landing svg` rule in `public/css/styles.css` only if the icon needs different sizing or padding to look right inside its bordered box. Bump `?v=` of changed files by 0.1.
 
+- [ ] 20. Replace the browser alert on Give up
+  - [ ] 20.1 Use an in-site confirmation dialog for Give up
+    - In `public/js/puzzledpixels.js` and `public/css/styles.css`, replace `window.confirm('Give up this puzzle?')` in `giveUp` with a small in-game confirmation card styled like the win card (paper card, ink border, lime top bar, same backdrop): heading "Give up this puzzle?", one line saying the round ends with no score and no credits, a primary "Keep playing" button (focused by default) and a secondary "Give up" button. Escape or "Keep playing" dismisses it and returns focus to the game; "Give up" sends `puzzle_abandon` (errors ignored) and closes the game as before. Built with `textContent`, role="alertdialog" with aria-labelledby/aria-describedby, focus trapped inside, honours reduced motion. Bump `?v=` of changed files by 0.1.
+
 ## Task Dependency Graph
 
 ```json
@@ -289,7 +293,8 @@ This plan adds server-verified scoring and credit rewards to Puzzled Pixels. It 
     { "id": 18, "tasks": ["17.1"] },
     { "id": 19, "tasks": ["17.2"] },
     { "id": 20, "tasks": ["18.1"] },
-    { "id": 21, "tasks": ["19.1"] }
+    { "id": 21, "tasks": ["19.1"] },
+    { "id": 22, "tasks": ["20.1"] }
   ]
 }
 ```
