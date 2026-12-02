@@ -141,3 +141,14 @@ The home page now has a light and dark theme with a toggle in the bottom-left co
 - Chat feedback became quick layout edits, such as reordering sections and matching box styles.
 
 **Up next:** Check dark mode and the new sections in a browser, then upload the rebuilt bundle.
+
+
+## 2026-12-02 20:50 — Showcase images for the judges
+
+Two presentation images are ready for the documentation carousel. One shows how xplain it! works, from search to video to collaboration to earning credits, and why it is different. The other shows how Kiro was used to build it, with "Approve for me" highlighted as the biggest time saver. The second image states that it was itself made with Kiro. The live-site upload bundle was also rebuilt, and a Devpost project story draft was added.
+
+**How Kiro helped**
+- Steering rules and the 19 specs supplied the facts for both images, so the claims match the project.
+- The agent drew each image, looked at its own render, and fixed text that overflowed its boxes.
+
+**Up next:** Drop both images into the carousel and review the Devpost story.

@@ -120,4 +120,6 @@ Neither game calls Gemini, so they cost nothing to run. They also give a reason 
 <br>
 ## Closing Note
 
+The interface is clean and consistent, with a Neo-Brutalist look, light and dark themes, a playful ghost and smooth loading and video playback, so it feels easy to use from the first visit. The idea is fresh and practical: explain a concept once, search for it for free, and let the community improve it together, which keeps AI video learning affordable to run.
+
 xplain it! is not just a quick MVP built for a hackathon. It has real accounts with email verification, a transaction-safe credit ledger, a full collaboration flow, generated video with voiceover and illustrations, community features, a themed and accessible interface, and a deployment guide for shared hosting. It is polished enough to grow into a real-world learning platform.

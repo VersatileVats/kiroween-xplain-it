@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#141414" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAF6EE"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect x="8" y="8" width="1584" height="884" fill="none" stroke="#141414" stroke-width="6"/>
+
+  <!-- Header -->
+  <rect x="48" y="40" width="150" height="54" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+  <text x="123" y="77" font-size="26" font-weight="900" text-anchor="middle" fill="#141414">KIROWEEN</text>
+  <text x="48" y="168" font-size="76" font-weight="900" fill="#141414" letter-spacing="-2">Built with Kiro</text>
+  <text x="48" y="212" font-size="32" font-weight="700" fill="#141414">Rules first, specs next, an agent that keeps moving, and me reviewing.</text>
+
+  <g font-weight="900" text-anchor="middle" fill="#141414">
+    <rect x="1236" y="46" width="320" height="150" fill="#141414"/>
+    <rect x="1226" y="36" width="320" height="150" fill="#7AE582" stroke="#141414" stroke-width="4"/>
+    <text x="1386" y="108" font-size="64">19 specs</text>
+    <text x="1386" y="144" font-size="22">features and bug fixes,</text>
+    <text x="1386" y="170" font-size="22">from idea to tasks</text>
+  </g>
+
+  <!-- Workflow -->
+  <text x="48" y="276" font-size="26" font-weight="900" fill="#141414" letter-spacing="3">MY KIRO WORKFLOW</text>
+  <rect x="48" y="286" width="250" height="6" fill="#141414"/>
+
+  <g font-weight="900" fill="#141414">
+    <!-- 1 -->
+    <rect x="58" y="326" width="360" height="236" fill="#141414"/>
+    <rect x="48" y="316" width="360" height="236" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+    <circle cx="82" cy="350" r="22" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+    <text x="82" y="359" font-size="26" text-anchor="middle">1</text>
+    <text x="116" y="358" font-size="25">STEERING</text>
+    <text x="68" y="405" font-size="20" font-weight="700">Product, tech and structure</text>
+    <text x="68" y="434" font-size="20" font-weight="700">files hold the stack, credit</text>
+    <text x="68" y="463" font-size="20" font-weight="700">rules and folder layout.</text>
+    <rect x="68" y="486" width="320" height="46" fill="#4CC9F0" stroke="#141414" stroke-width="3"/>
+    <text x="228" y="517" font-size="20" text-anchor="middle">Kiro never forgets the rules</text>
+
+    <!-- 2 -->
+    <rect x="438" y="326" width="360" height="236" fill="#141414"/>
+    <rect x="428" y="316" width="360" height="236" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+    <circle cx="462" cy="350" r="22" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+    <text x="462" y="359" font-size="26" text-anchor="middle">2</text>
+    <text x="496" y="358" font-size="25">SPECS</text>
+    <text x="448" y="405" font-size="20" font-weight="700">Every feature gets a spec:</text>
+    <text x="448" y="434" font-size="20" font-weight="700">requirements, then design,</text>
+    <text x="448" y="463" font-size="20" font-weight="700">then a task list.</text>
+    <rect x="448" y="486" width="320" height="46" fill="#FFBE0B" stroke="#141414" stroke-width="3"/>
+    <text x="608" y="517" font-size="20" text-anchor="middle">Plan before code</text>
+
+    <!-- 3 (highlight) -->
+    <rect x="818" y="326" width="360" height="236" fill="#141414"/>
+    <rect x="808" y="316" width="360" height="236" fill="#FF6B6B" stroke="#141414" stroke-width="4"/>
+    <circle cx="842" cy="350" r="22" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+    <text x="842" y="359" font-size="26" text-anchor="middle">3</text>
+    <text x="876" y="358" font-size="25">APPROVE FOR ME</text>
+    <text x="828" y="405" font-size="20" font-weight="700">Kiro works through spec</text>
+    <text x="828" y="434" font-size="20" font-weight="700">tasks and tool steps without</text>
+    <text x="828" y="463" font-size="20" font-weight="700">asking me at every step.</text>
+    <rect x="828" y="486" width="320" height="46" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+    <text x="988" y="517" font-size="20" text-anchor="middle">The biggest time saver</text>
+
+    <!-- 4 -->
+    <rect x="1198" y="326" width="354" height="236" fill="#141414"/>
+    <rect x="1188" y="316" width="354" height="236" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+    <circle cx="1222" cy="350" r="22" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+    <text x="1222" y="359" font-size="26" text-anchor="middle">4</text>
+    <text x="1256" y="358" font-size="25">HOOKS + LOGS</text>
+    <text x="1208" y="405" font-size="20" font-weight="700">A session-log hook writes</text>
+    <text x="1208" y="434" font-size="20" font-weight="700">a devlog, so the story of</text>
+    <text x="1208" y="463" font-size="20" font-weight="700">the build is recorded.</text>
+    <rect x="1208" y="486" width="314" height="46" fill="#7AE582" stroke="#141414" stroke-width="3"/>
+    <text x="1365" y="517" font-size="20" text-anchor="middle">Everything stays in /.kiro</text>
+  </g>
+
+  <!-- Arrows -->
+  <g fill="#FFBE0B" stroke="#141414" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="418" cy="441" r="16"/>
+    <path d="M413 433 L425 441 L413 449" fill="none"/>
+    <circle cx="798" cy="441" r="16"/>
+    <path d="M793 433 L805 441 L793 449" fill="none"/>
+    <circle cx="1178" cy="441" r="16"/>
+    <path d="M1173 433 L1185 441 L1173 449" fill="none"/>
+  </g>
+
+  <!-- Approve for me -->
+  <text x="48" y="616" font-size="26" font-weight="900" fill="#141414" letter-spacing="3">HOW "APPROVE FOR ME" HELPED</text>
+  <rect x="48" y="626" width="420" height="6" fill="#141414"/>
+
+  <g font-weight="900" fill="#141414">
+    <rect x="58" y="656" width="488" height="116" fill="#141414"/>
+    <rect x="48" y="646" width="488" height="116" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+    <text x="68" y="684" font-size="24">Momentum</text>
+    <text x="68" y="714" font-size="19" font-weight="700">Big tasks touching PHP, SQL, JS and</text>
+    <text x="68" y="740" font-size="19" font-weight="700">tests ran start to finish.</text>
+
+    <rect x="574" y="656" width="488" height="116" fill="#141414"/>
+    <rect x="564" y="646" width="488" height="116" fill="#4CC9F0" stroke="#141414" stroke-width="4"/>
+    <text x="584" y="684" font-size="24">I stayed the reviewer</text>
+    <text x="584" y="714" font-size="19" font-weight="700">I read the results and steered, instead</text>
+    <text x="584" y="740" font-size="19" font-weight="700">of clicking yes again and again.</text>
+
+    <rect x="1090" y="656" width="462" height="116" fill="#141414"/>
+    <rect x="1080" y="646" width="462" height="116" fill="#7AE582" stroke="#141414" stroke-width="4"/>
+    <text x="1100" y="684" font-size="24">Fast bug fixes</text>
+    <text x="1100" y="714" font-size="19" font-weight="700">Small bugfix specs went from report</text>
+    <text x="1100" y="740" font-size="19" font-weight="700">to fix without stalling.</text>
+  </g>
+
+  <!-- Made with Kiro banner -->
+  <rect x="48" y="788" width="1504" height="80" fill="#141414"/>
+  <rect x="68" y="804" width="230" height="48" fill="#FFBE0B" stroke="#FAF6EE" stroke-width="3"/>
+  <text x="183" y="837" font-size="23" font-weight="900" fill="#141414" text-anchor="middle">MADE WITH KIRO</text>
+  <text x="326" y="824" font-size="23" font-weight="900" fill="#FAF6EE">Even this image was made in Kiro.</text>
+  <text x="326" y="852" font-size="19" font-weight="700" fill="#FAF6EE">One chat prompt, SVG written by Kiro, checked and fixed from its own render.</text>
+</svg>

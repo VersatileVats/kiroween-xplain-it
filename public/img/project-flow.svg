@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#141414" opacity="0.12"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#141414"/></marker></defs>
+<style>.t{font-weight:900;font-size:22px;fill:#141414}.s{font-weight:700;font-size:17px;fill:#141414}.l{font-weight:900;font-size:17px;fill:#141414;paint-order:stroke;stroke:#EFEBE0;stroke-width:5px}.z{font-weight:900;font-size:16px;letter-spacing:3px;fill:#141414}</style>
+<rect width="1600" height="900" fill="#FAF6EE"/><rect width="1600" height="900" fill="url(#dots)"/>
+<rect x="8" y="8" width="1584" height="884" fill="none" stroke="#141414" stroke-width="6"/>
+<rect x="48" y="48" width="150" height="44" fill="#FFBE0B" stroke="#141414" stroke-width="4"/><text x="123" y="79" font-size="22" font-weight="900" text-anchor="middle" fill="#141414">KIROWEEN</text>
+<text x="222" y="94" font-size="56" font-weight="900" fill="#141414" letter-spacing="-1">How xplain it! flows</text>
+<text x="48" y="130" font-size="26" font-weight="700" fill="#141414">From a search to a shared v2, and where every credit goes.</text>
+<rect x="28" y="150" width="1544" height="280" fill="#EFEBE0" stroke="#141414" stroke-width="3"/>
+<text x="1552" y="172" class="z" text-anchor="end">1  FIND AND WATCH</text>
+<rect x="28" y="440" width="1544" height="235" fill="#EFEBE0" stroke="#141414" stroke-width="3"/>
+<text x="1552" y="462" class="z" text-anchor="end">2  CREATE</text>
+<rect x="28" y="685" width="1544" height="190" fill="#EFEBE0" stroke="#141414" stroke-width="3"/>
+<text x="1552" y="707" class="z" text-anchor="end">3  COLLABORATE</text>
+<rect x="56" y="223" width="230" height="90" fill="#141414"/>
+<rect x="48" y="215" width="230" height="90" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="163" y="256" class="t" text-anchor="middle">Search</text>
+<text x="163" y="284" class="s" text-anchor="middle">Free SQL first</text>
+<path d="M278 260 H311" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<polygon points="323,268 408,213 493,268 408,323" fill="#141414"/>
+<polygon points="315,260 400,205 485,260 400,315" fill="#FFBE0B" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+<text x="400" y="268" class="t" text-anchor="middle">Match?</text>
+<path d="M485 260 H556" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="508" y="248" class="l">yes</text>
+<rect x="568" y="223" width="250" height="90" fill="#141414"/>
+<rect x="560" y="215" width="250" height="90" fill="#7AE582" stroke="#141414" stroke-width="4"/>
+<text x="685" y="256" class="t" text-anchor="middle">Watch the video</text>
+<text x="685" y="284" class="s" text-anchor="middle">Free, guests welcome</text>
+<path d="M810 260 H866" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="878" y="223" width="210" height="90" fill="#141414"/>
+<rect x="870" y="215" width="210" height="90" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+<text x="975" y="256" class="t" text-anchor="middle">Explain It Back</text>
+<text x="975" y="284" class="s" text-anchor="middle">AI grades, you earn</text>
+<path d="M1090 260 H1176" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="1096" y="248" class="l">+credits</text>
+<rect x="1188" y="223" width="372" height="90" fill="#141414"/>
+<rect x="1180" y="215" width="372" height="90" fill="#4CC9F0" stroke="#141414" stroke-width="4"/>
+<text x="1366" y="256" class="t" text-anchor="middle">Credit wallet</text>
+<text x="1366" y="284" class="s" text-anchor="middle">100 on sign-up. Ledger always adds up.</text>
+<path d="M400 315 V346" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="412" y="336" class="l">no</text>
+<rect x="298" y="358" width="220" height="70" fill="#141414"/>
+<rect x="290" y="350" width="220" height="70" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="400" y="381" class="t" text-anchor="middle">AI matching</text>
+<text x="400" y="409" class="s" text-anchor="middle">Only when SQL is empty</text>
+<path d="M510 385 H685 V309" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="560" y="376" class="l">found</text>
+<path d="M400 420 V465 H173 V486" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="412" y="456" class="l">still none</text>
+<rect x="56" y="498" width="250" height="80" fill="#141414"/>
+<rect x="48" y="490" width="250" height="80" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="173" y="526" class="t" text-anchor="middle">Log in + verify</text>
+<text x="173" y="554" class="s" text-anchor="middle">6-digit code, 100 credits</text>
+<path d="M298 530 H336" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="348" y="498" width="270" height="80" fill="#141414"/>
+<rect x="340" y="490" width="270" height="80" fill="#FF6B6B" stroke="#141414" stroke-width="4"/>
+<text x="475" y="526" class="t" text-anchor="middle">Generate: 20 credits</text>
+<text x="475" y="554" class="s" text-anchor="middle">Pick a lens, AI writes it</text>
+<path d="M610 530 H646" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="658" y="498" width="260" height="80" fill="#141414"/>
+<rect x="650" y="490" width="260" height="80" fill="#4CC9F0" stroke="#141414" stroke-width="4"/>
+<text x="780" y="526" class="t" text-anchor="middle">Preview + record</text>
+<text x="780" y="554" class="s" text-anchor="middle">Browser makes the video</text>
+<path d="M910 530 H931" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<polygon points="943,538 1028,488 1113,538 1028,588" fill="#141414"/>
+<polygon points="935,530 1020,480 1105,530 1020,580" fill="#FFBE0B" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+<text x="1020" y="538" class="t" text-anchor="middle">Approve?</text>
+<path d="M1105 530 H1146" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="1112" y="518" class="l">yes</text>
+<rect x="1158" y="498" width="280" height="80" fill="#141414"/>
+<rect x="1150" y="490" width="280" height="80" fill="#7AE582" stroke="#141414" stroke-width="4"/>
+<text x="1290" y="526" class="t" text-anchor="middle">Publish v1</text>
+<text x="1290" y="554" class="s" text-anchor="middle">Public catalog and search</text>
+<path d="M1020 580 V604" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="1042" y="600" class="l">not yet</text>
+<rect x="918" y="616" width="220" height="60" fill="#141414"/>
+<rect x="910" y="608" width="220" height="60" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="1020" y="634" class="t" text-anchor="middle">Saved in Drafts</text>
+<text x="1020" y="662" class="s" text-anchor="middle">Credits never lost</text>
+<text x="48" y="728" class="s">On any explainer you did not create</text>
+<rect x="56" y="758" width="300" height="80" fill="#141414"/>
+<rect x="48" y="750" width="300" height="80" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="198" y="786" class="t" text-anchor="middle">Request collaboration</text>
+<text x="198" y="814" class="s" text-anchor="middle">Say why, 10 credits freeze</text>
+<path d="M348 790 H386" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="398" y="758" width="250" height="80" fill="#141414"/>
+<rect x="390" y="750" width="250" height="80" fill="#FFBE0B" stroke="#141414" stroke-width="4"/>
+<text x="515" y="786" class="t" text-anchor="middle">Creator emailed</text>
+<text x="515" y="814" class="s" text-anchor="middle">24 hours to reply</text>
+<path d="M640 790 H711" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<polygon points="723,798 808,743 893,798 808,853" fill="#141414"/>
+<polygon points="715,790 800,735 885,790 800,845" fill="#FFFFFF" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+<text x="800" y="798" class="t" text-anchor="middle">Reply?</text>
+<path d="M885 790 H905 V746 H986" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="909" y="738" class="l">accept</text>
+<rect x="998" y="724" width="440" height="60" fill="#141414"/>
+<rect x="990" y="716" width="440" height="60" fill="#7AE582" stroke="#141414" stroke-width="4"/>
+<text x="1190" y="742" class="t" text-anchor="middle">Accept: cost split 50:50</text>
+<text x="1190" y="770" class="s" text-anchor="middle">v2 publishes, v1 stays viewable</text>
+<path d="M905 790 V826 H986" fill="none" stroke="#141414" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="912" y="818" class="l">no</text>
+<rect x="998" y="804" width="440" height="60" fill="#141414"/>
+<rect x="990" y="796" width="440" height="60" fill="#FF6B6B" stroke="#141414" stroke-width="4"/>
+<text x="1190" y="822" class="t" text-anchor="middle">Decline or no reply</text>
+<text x="1190" y="850" class="s" text-anchor="middle">10 credits refunded in full</text>
+</svg>
