@@ -118,8 +118,25 @@ Neither game calls Gemini, so they cost nothing to run. They also give a reason 
 
 <hr>
 <br>
+## Why Gemini APIs and Not AWS?
+
+Late in the project we asked whether AWS AI services would have been a better choice. We compared the two honestly and kept Gemini. These are the reasons.
+
+- **One service covers every AI feature.** xplain it! needs structured JSON for the article, script and scenes, text-to-speech narration, scene illustrations, search embeddings and the Explain It Back grader. Gemini provides all of them through one API with one server-side key. On AWS the same features would be split across several services, such as Bedrock for text, images and embeddings and Polly for voice. That would mean more setup, more permissions and more places to fail.
+- **It suits shared hosting.** Our target is Hostinger shared PHP. A Gemini call is a plain HTTPS request from PHP, so there is nothing heavy to install. AWS requests normally need signed requests or the AWS SDK, which adds weight and configuration that shared hosting handles poorly.
+- **Structured output fits our rules.** Every explainer must return a validated JSON structure, with a set number of scenes whose timings add up to about 30 seconds. Gemini's schema-based JSON output lets the server enforce this directly.
+- **Cost control stayed simple.** Our credit system depends on knowing what each explainer costs. With one provider and a small set of model settings, we could cap image calls, rate-limit embeddings and keep the 20-credit price predictable.
+- **Familiarity and available credits.** We already knew the Gemini API well, and we had Gemini credits to build and test the whole project. That let us test the full loop of generation, voiceover, illustration and search repeatedly without worrying about the bill.
+- **Switching had no benefit for users.** The project was finished and working. Moving to AWS would have meant rewriting the AI client and prompts, re-testing the voiceover and video recording, and risking new bugs, with no visible gain for learners.
+
+AWS is a strong platform, and it offers advantages such as fine-grained access control and enterprise features that this project does not need. Because all Gemini code lives in one place on the server (`api/lib/`), the app could move to another provider later if it ever needs to. For xplain it! today, Gemini was the simplest, most complete and most affordable fit.
+
+<hr>
+<br>
 ## Closing Note
 
 The interface is clean and consistent, with a Neo-Brutalist look, light and dark themes, a playful ghost and smooth loading and video playback, so it feels easy to use from the first visit. The idea is fresh and practical: explain a concept once, search for it for free, and let the community improve it together, which keeps AI video learning affordable to run.
 
 xplain it! is not just a quick MVP built for a hackathon. It has real accounts with email verification, a transaction-safe credit ledger, a full collaboration flow, generated video with voiceover and illustrations, community features, a themed and accessible interface, and a deployment guide for shared hosting. It is polished enough to grow into a real-world learning platform.
+
+![](https://hackathonmaverick.in/images/xit-built-with-kiro.png)
