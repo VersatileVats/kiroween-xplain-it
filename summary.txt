@@ -1,4 +1,0 @@
-MediaWavTest: OK (19 tests, 942 assertions)
-MediaSceneImageStoreTest: OK (2 tests, 8 assertions)
-MediaDeletePathShapesTest: OK (3 tests, 2263 assertions)
-MediaVideoExtensionExplorationTest: OK (6 tests, 6 assertions)

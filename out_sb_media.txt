@@ -1,7 +1,0 @@
-
-[tests/bootstrap.php] TEST RUN ABORTED: connection setting TEST_DB_DSN is missing. Set it to the test database, e.g.
-    TEST_DB_DSN="mysql:host=127.0.0.1;dbname=xplain_test;charset=utf8mb4"
-  (plus TEST_DB_USER and TEST_DB_PASS if needed).
-  Database tests are never skipped silently (Requirement 22.5).
-  To run only the tests that need no database: composer test:nodb
-
